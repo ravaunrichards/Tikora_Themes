@@ -67,12 +67,15 @@ function App() {
     try { return JSON.parse(localStorage.getItem('tikora-themes.favorites') ?? '[]') as string[] } catch { return [] }
   })
   const [importedTheme, setImportedTheme] = useState<ThemeManifest | null>(null)
+  const [userThemes, setUserThemes] = useState<ThemeManifest[]>(() => {
+    try { return JSON.parse(localStorage.getItem('tikora-themes.user-themes') ?? '[]') as ThemeManifest[] } catch { return [] }
+  })
+  const [showFavorites, setShowFavorites] = useState(false)
   const [accent, setAccent] = useState('#8B78FF')
   const importInput = useRef<HTMLInputElement>(null)
   const availableThemes = useMemo(
-    () => importedTheme && !themeLibrary.some((theme) => theme.id === importedTheme.id)
-      ? [...themeLibrary, importedTheme] : themeLibrary,
-    [importedTheme],
+    () => [...themeLibrary, ...userThemes, ...(importedTheme && ![...themeLibrary, ...userThemes].some((theme) => theme.id === importedTheme.id) ? [importedTheme] : [])],
+    [importedTheme, userThemes],
   )
   const selectedTheme = useMemo(
     () => availableThemes.find((theme) => theme.id === selectedId) ?? themeLibrary[0],
@@ -90,7 +93,8 @@ function App() {
     localStorage.setItem('tikora-themes.selected', selectedId)
     localStorage.setItem('tikora-themes.favorites', JSON.stringify(favorites))
     localStorage.setItem('tikora-themes.custom-accents', JSON.stringify(customAccents))
-  }, [selectedId, favorites, customAccents])
+    localStorage.setItem('tikora-themes.user-themes', JSON.stringify(userThemes))
+  }, [selectedId, favorites, customAccents, userThemes])
 
   useEffect(() => {
     setAccent(customAccents[selectedTheme.id] ?? selectedTheme.tokens.color.brand.violet)
@@ -133,13 +137,39 @@ function App() {
     }
   }
 
+  const saveUserTheme = (theme: ThemeManifest) => {
+    setUserThemes((current) => [...current.filter((item) => item.id !== theme.id), theme])
+    setSelectedId(theme.id)
+  }
+  const duplicateTheme = () => {
+    const id = selectedTheme.id + '-custom-' + Date.now().toString(36)
+    saveUserTheme({ ...selectedTheme, id, name: selectedTheme.name + ' Copy', metadata: { ...selectedTheme.metadata, status: 'draft' } })
+  }
+  const renameTheme = () => {
+    if (!userThemes.some((theme) => theme.id === selectedTheme.id)) { window.alert('Duplicate a library theme before renaming it.'); return }
+    const name = window.prompt('Name this theme', selectedTheme.name)?.trim()
+    if (name) saveUserTheme({ ...selectedTheme, name })
+  }
+  const deleteTheme = () => {
+    if (!userThemes.some((theme) => theme.id === selectedTheme.id)) { window.alert('Built-in library themes cannot be deleted.'); return }
+    if (!window.confirm('Delete ' + selectedTheme.name + '?')) return
+    setUserThemes((current) => current.filter((theme) => theme.id !== selectedTheme.id))
+    setFavorites((current) => current.filter((id) => id !== selectedTheme.id))
+    setSelectedId(themeLibrary[0].id)
+  }
+  const restoreTheme = () => {
+    setCustomAccents((current) => { const next = { ...current }; delete next[selectedTheme.id]; return next })
+    if (userThemes.some((theme) => theme.id === selectedTheme.id)) { setUserThemes((current) => current.filter((theme) => theme.id !== selectedTheme.id)); setSelectedId(themeLibrary[0].id) }
+    else setAccent(selectedTheme.tokens.color.brand.violet)
+  }
+
   const filteredThemes = availableThemes.filter((theme) => {
     const matchesQuery = `${theme.name} ${theme.description} ${theme.category}`
       .toLowerCase()
       .includes(query.toLowerCase())
     const matchesCollection = activeCollection === 'All collections'
       || theme.category === activeCollection.toLowerCase().replaceAll(' ', '-')
-    return matchesQuery && matchesCollection
+    return matchesQuery && matchesCollection && (!showFavorites || favorites.includes(theme.id))
   })
 
   return (
@@ -262,6 +292,10 @@ function App() {
               <div className="studio-actions" aria-label="Theme actions">
                 <label className="studio-actions__color">Accent <input aria-label="Custom accent color" type="color" value={accent} onChange={(event) => { const value = event.target.value; setAccent(value); setCustomAccents((current) => ({ ...current, [selectedTheme.id]: value })) }} /></label>
                 <button type="button" onClick={toggleFavorite}>{favorites.includes(selectedTheme.id) ? '★ Saved favorite' : '☆ Add favorite'}</button>
+                <button type="button" onClick={duplicateTheme}>Duplicate</button>
+                <button type="button" onClick={renameTheme}>Rename</button>
+                <button type="button" onClick={deleteTheme}>Delete custom</button>
+                <button type="button" onClick={restoreTheme}>Restore defaults</button>
                 <button type="button" onClick={exportTheme}>Export JSON</button>
                 <button type="button" onClick={() => importInput.current?.click()}>Import theme</button>
                 <input ref={importInput} hidden type="file" accept="application/json,.json" onChange={(event) => { void importTheme(event.target.files?.[0]); event.currentTarget.value = '' }} />
