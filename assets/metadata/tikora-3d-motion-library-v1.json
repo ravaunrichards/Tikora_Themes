@@ -15,7 +15,9 @@
     "modificationAllowed": true
   },
   "files": {
-    "source": [],
+    "source": [
+      "assets/3d/motion/catalog.json"
+    ],
     "runtime": [
       "assets/3d/motion/slow-orbit.motion.json",
       "assets/3d/motion/hover-float.motion.json",
