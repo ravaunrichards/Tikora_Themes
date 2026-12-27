@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tikora-scene-luxury-showroom-v1",
+  "name": "Luxury Showroom",
+  "type": "3d-presentation-scene",
+  "units": {
+    "distance": "meters",
+    "lightIntensity": "relative"
+  },
+  "environment": {
+    "background": "#090A0F",
+    "ambientIntensity": 0.32,
+    "exposure": 1.12
+  },
+  "camera": {
+    "projection": "orthographic",
+    "position": [
+      3.8,
+      2.1,
+      4.4
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "scale": 4.2
+  },
+  "lights": [
+    {
+      "type": "area",
+      "position": [
+        -4,
+        4,
+        3
+      ],
+      "intensity": 3.4,
+      "color": "#FFF0C9",
+      "size": 3
+    },
+    {
+      "type": "area",
+      "position": [
+        4,
+        2,
+        1
+      ],
+      "intensity": 2,
+      "color": "#E6C27A",
+      "size": 2
+    },
+    {
+      "type": "area",
+      "position": [
+        0,
+        -2,
+        -4
+      ],
+      "intensity": 1,
+      "color": "#9D87C9",
+      "size": 3
+    }
+  ],
+  "postProcessing": {
+    "bloom": 0.08,
+    "vignette": 0.24,
+    "ambientOcclusion": true
+  },
+  "performance": {
+    "maxPixelRatio": 2,
+    "shadows": "soft",
+    "mobileQuality": "medium"
+  },
+  "notes": "Presentation profile for future model preview rendering. Validate with the selected rendering engine before release."
+}
