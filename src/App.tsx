@@ -7,7 +7,7 @@ import prismPreview from '../assets/3d/previews/tikora-prism-emblem-v1.svg'
 
 const collections = [
   'Dark', 'Light', 'AMOLED', 'Glassmorphism', '3D Realistic', 'Luxury',
-  'Minimal', 'Gradient', 'Nature', 'Futuristic', 'Gaming',
+  'Minimalist', 'Gradient', 'Nature', 'Futuristic', 'Gaming',
   'Creator', 'Seasonal', 'Accessibility', 'High Contrast',
 ]
 
@@ -60,6 +60,9 @@ function App() {
   const [selectedId, setSelectedId] = useState(() => localStorage.getItem('tikora-themes.selected') ?? 'tikora-dark')
   const [activeCollection, setActiveCollection] = useState('All collections')
   const [query, setQuery] = useState('')
+  const [customAccents, setCustomAccents] = useState<Record<string, string>>(() => {
+    try { return JSON.parse(localStorage.getItem('tikora-themes.custom-accents') ?? '{}') as Record<string, string> } catch { return {} }
+  })
   const [favorites, setFavorites] = useState<string[]>(() => {
     try { return JSON.parse(localStorage.getItem('tikora-themes.favorites') ?? '[]') as string[] } catch { return [] }
   })
@@ -86,11 +89,12 @@ function App() {
   useEffect(() => {
     localStorage.setItem('tikora-themes.selected', selectedId)
     localStorage.setItem('tikora-themes.favorites', JSON.stringify(favorites))
-  }, [selectedId, favorites])
+    localStorage.setItem('tikora-themes.custom-accents', JSON.stringify(customAccents))
+  }, [selectedId, favorites, customAccents])
 
   useEffect(() => {
-    setAccent(selectedTheme.tokens.color.brand.violet)
-  }, [selectedTheme])
+    setAccent(customAccents[selectedTheme.id] ?? selectedTheme.tokens.color.brand.violet)
+  }, [selectedTheme, customAccents])
 
   useEffect(() => {
     const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
