@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tikora-amoled",
+  "name": "TIKORA AMOLED",
+  "version": "0.1.0",
+  "category": "amoled",
+  "description": "Reference manifest based on the existing AMOLED TIKORA surface tokens.",
+  "baseMode": "amoled",
+  "compatibility": {
+    "themeEngine": ">=1.0.0",
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  "tokens": {
+    "color": {
+      "brand": {
+        "rose": "#ff4d86",
+        "violet": "#9c75ff",
+        "cyan": "#4ad5df",
+        "gold": "#f6c86a"
+      },
+      "text": {
+        "primary": "#f5f6ff",
+        "secondary": "#aeb7d0",
+        "muted": "#8791ad"
+      },
+      "surface": {
+        "canvas": "#000000",
+        "raised": "#080808",
+        "elevated": "#101010",
+        "overlay": "rgba(8,8,8,.98)"
+      },
+      "border": {
+        "subtle": "rgba(255,255,255,.12)"
+      },
+      "focus": {
+        "ring": "#4ad5df"
+      }
+    },
+    "spacing": {
+      "1": 4,
+      "2": 8,
+      "3": 12,
+      "4": 16,
+      "5": 20,
+      "6": 24,
+      "8": 32,
+      "10": 40
+    },
+    "radius": {
+      "sm": 8,
+      "md": 12,
+      "lg": 18,
+      "xl": 24
+    },
+    "typography": {
+      "body": "Inter, ui-sans-serif, system-ui, sans-serif",
+      "display": "Inter, ui-sans-serif, system-ui, sans-serif"
+    },
+    "motion": {
+      "fast": 140,
+      "standard": 200,
+      "easeStandard": "cubic-bezier(.2,.75,.25,1)"
+    },
+    "elevation": {
+      "card": "none"
+    }
+  },
+  "assets": [],
+  "metadata": {
+    "status": "reference",
+    "sourceRepository": "ravaunrichards/Tikora",
+    "sourceFile": "src/design-system.css",
+    "tags": [
+      "amoled",
+      "current-baseline",
+      "reference"
+    ]
+  }
+}
