@@ -53,3 +53,25 @@ Work proceeds in order. A phase is not complete until its acceptance criteria ar
 - Publish release documentation and a verified completion report.
 
 Do not move to another repository in the five-repository programme until Tikora Themes is completed and reviewed.
+
+
+## Implementation checkpoint — 2026-12-26
+
+### Completed in the repository
+- Repository foundation, naming, documentation, and ownership boundaries.
+- Verified TIKORA host token baseline and global-theme/profile-theme distinction.
+- Versioned theme manifest schema, runtime validator, semantic token mapper, and web adapter.
+- Theme Studio starter interface and fifteen-family catalog index.
+- Three host-reference themes and twelve explicitly draft theme concepts.
+- Initial registered TIKORA Prism Emblem glTF 2.0 PBR model and procedural generator source.
+- GitHub Actions workflow configured for Node.js 24 and 26.
+
+### Still in progress
+- Final CI verification after the fifteen-theme catalog and PBR asset checks were added.
+- Visual review and contrast verification for every theme on real TIKORA screens.
+- Complete 3D asset library, rendered preview images, source and optimized variants.
+- Theme customization, favorites, user-created themes, import/export, and saved theme preferences.
+- TIKORA host integration. Authentication and global settings persistence must reuse the existing host contracts; no second login or duplicate account system is allowed.
+
+### Release rule
+The twelve new theme packs remain drafts. Do not mark them published until visual review, accessibility checks, device compatibility, and the TIKORA host integration checks have passed.
