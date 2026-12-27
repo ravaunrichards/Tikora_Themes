@@ -66,17 +66,13 @@ function App() {
   const [favorites, setFavorites] = useState<string[]>(() => {
     try { return JSON.parse(localStorage.getItem('tikora-themes.favorites') ?? '[]') as string[] } catch { return [] }
   })
-  const [importedTheme, setImportedTheme] = useState<ThemeManifest | null>(null)
   const [userThemes, setUserThemes] = useState<ThemeManifest[]>(() => {
     try { return JSON.parse(localStorage.getItem('tikora-themes.user-themes') ?? '[]') as ThemeManifest[] } catch { return [] }
   })
   const [showFavorites, setShowFavorites] = useState(false)
   const [accent, setAccent] = useState('#8B78FF')
   const importInput = useRef<HTMLInputElement>(null)
-  const availableThemes = useMemo(
-    () => [...themeLibrary, ...userThemes, ...(importedTheme && ![...themeLibrary, ...userThemes].some((theme) => theme.id === importedTheme.id) ? [importedTheme] : [])],
-    [importedTheme, userThemes],
-  )
+  const availableThemes = useMemo(() => [...themeLibrary, ...userThemes], [userThemes])
   const selectedTheme = useMemo(
     () => availableThemes.find((theme) => theme.id === selectedId) ?? themeLibrary[0],
     [availableThemes, selectedId],
@@ -232,7 +228,7 @@ function App() {
               <h2>Theme library</h2>
               <p>The library includes the three existing TIKORA appearance modes plus twelve curated theme concepts. The new collections remain drafts until visual, accessibility, and device reviews are complete.</p>
             </div>
-            <div className="library-count"><strong>{themeLibrary.length.toString().padStart(2, '0')}</strong><span>THEME CONCEPTS</span></div>
+            <div className="library-count"><strong>{availableThemes.length.toString().padStart(2, '0')}</strong><span>THEME CONCEPTS</span></div>
           </section>
 
           <div className="toolbar">
@@ -241,7 +237,8 @@ function App() {
               <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search themes..." />
               <kbd>⌘ K</kbd>
             </label>
-            <span className="toolbar__note">Sorted by TIKORA collection</span>
+            <button type="button" className={showFavorites ? "chip chip--active" : "chip"} aria-pressed={showFavorites} onClick={() => setShowFavorites((value) => !value)}>★ Favorites</button>
+            <span className="toolbar__note">Showing {filteredThemes.length} of {availableThemes.length} themes</span>
           </div>
 
           <section className="theme-grid" aria-label="Available themes">
@@ -253,7 +250,7 @@ function App() {
                 onSelect={() => setSelectedId(theme.id)}
               />
             ))}
-            {filteredThemes.length === 0 && <div className="empty-state">No reference themes match this search. The wider collection is planned for the next build phases.</div>}
+            {filteredThemes.length === 0 && <div className="empty-state">No themes match these filters. Try another search or collection, or turn off Favorites.</div>}
           </section>
 
           <section className="lower-grid" id="collections">
