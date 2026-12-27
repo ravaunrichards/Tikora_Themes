@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0",
+  "textureCount": 5,
+  "entries": [
+    {
+      "id": "tikora-texture-brushed-titanium-v1",
+      "path": "assets/3d/textures/brushed-titanium.svg",
+      "name": "Brushed Titanium",
+      "tileable": true,
+      "kind": "presentation-overlay"
+    },
+    {
+      "id": "tikora-texture-carbon-weave-v1",
+      "path": "assets/3d/textures/carbon-weave.svg",
+      "name": "Carbon Weave",
+      "tileable": true,
+      "kind": "presentation-overlay"
+    },
+    {
+      "id": "tikora-texture-frosted-glass-v1",
+      "path": "assets/3d/textures/frosted-glass.svg",
+      "name": "Frosted Glass",
+      "tileable": true,
+      "kind": "presentation-overlay"
+    },
+    {
+      "id": "tikora-texture-iridescent-prism-v1",
+      "path": "assets/3d/textures/iridescent-prism.svg",
+      "name": "Iridescent Prism",
+      "tileable": true,
+      "kind": "presentation-overlay"
+    },
+    {
+      "id": "tikora-texture-satin-gold-v1",
+      "path": "assets/3d/textures/satin-gold.svg",
+      "name": "Satin Gold",
+      "tileable": true,
+      "kind": "presentation-overlay"
+    }
+  ]
+}
