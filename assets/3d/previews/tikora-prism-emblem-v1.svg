@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" role="img" aria-labelledby="title description">
+  <title id="title">TIKORA Prism Emblem visual preview</title>
+  <desc id="description">Illustrative premium 3D-style composition with a titanium pedestal, violet crystal, rose orbital ring, and cyan and gold accent spheres.</desc>
+  <defs>
+    <radialGradient id="violetGlow"><stop stop-color="#9c75ff" stop-opacity=".48"/><stop offset="1" stop-color="#9c75ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cyanGlow"><stop stop-color="#4ad5df" stop-opacity=".28"/><stop offset="1" stop-color="#4ad5df" stop-opacity="0"/></radialGradient>
+    <linearGradient id="titanium" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2f4ff"/><stop offset=".18" stop-color="#68748e"/><stop offset=".45" stop-color="#d4d9e8"/><stop offset=".7" stop-color="#303a53"/><stop offset="1" stop-color="#aeb8d0"/></linearGradient>
+    <linearGradient id="roseMetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd2e1"/><stop offset=".25" stop-color="#ff4d86"/><stop offset=".55" stop-color="#8d254f"/><stop offset=".78" stop-color="#ff91b5"/><stop offset="1" stop-color="#6c1d47"/></linearGradient>
+    <linearGradient id="violetCrystal" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#eee7ff"/><stop offset=".18" stop-color="#c5aaff"/><stop offset=".45" stop-color="#9c75ff"/><stop offset=".7" stop-color="#482a91"/><stop offset="1" stop-color="#21163f"/></linearGradient>
+    <linearGradient id="crystalFacet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff" stop-opacity=".9"/><stop offset=".4" stop-color="#d9caff" stop-opacity=".35"/><stop offset="1" stop-color="#4ad5df" stop-opacity=".2"/></linearGradient>
+    <linearGradient id="plinthTop" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e6eafa"/><stop offset=".2" stop-color="#9fa9c1"/><stop offset=".56" stop-color="#3e4964"/><stop offset="1" stop-color="#10182a"/></linearGradient>
+    <linearGradient id="plinthSide" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#11182a"/><stop offset=".24" stop-color="#66718a"/><stop offset=".5" stop-color="#27334b"/><stop offset=".78" stop-color="#8792aa"/><stop offset="1" stop-color="#141d31"/></linearGradient>
+    <radialGradient id="roseSphere" cx=".28" cy=".2" r=".85"><stop stop-color="#fff0f6"/><stop offset=".19" stop-color="#ff9ebd"/><stop offset=".47" stop-color="#ff4d86"/><stop offset=".78" stop-color="#8b2250"/><stop offset="1" stop-color="#351328"/></radialGradient>
+    <radialGradient id="cyanSphere" cx=".28" cy=".2" r=".85"><stop stop-color="#f1ffff"/><stop offset=".2" stop-color="#a1fbff"/><stop offset=".48" stop-color="#4ad5df"/><stop offset=".8" stop-color="#176978"/><stop offset="1" stop-color="#102a3d"/></radialGradient>
+    <radialGradient id="goldSphere" cx=".28" cy=".2" r=".85"><stop stop-color="#fff8db"/><stop offset=".2" stop-color="#ffe6a4"/><stop offset=".5" stop-color="#f6c86a"/><stop offset=".8" stop-color="#96652a"/><stop offset="1" stop-color="#382619"/></radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".4"/><stop offset=".3" stop-color="#af9eff" stop-opacity=".12"/><stop offset=".7" stop-color="#4ad5df" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".2"/></linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="drop" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="8"/><feOffset dy="11"/><feComponentTransfer><feFuncA type="linear" slope=".35"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <ellipse cx="404" cy="426" rx="248" ry="53" fill="#000" opacity=".48" filter="url(#shadow)"/>
+  <ellipse cx="408" cy="236" rx="267" ry="235" fill="url(#violetGlow)"/>
+  <ellipse cx="330" cy="260" rx="230" ry="200" fill="url(#cyanGlow)"/>
+  <g fill="none" stroke-linecap="round" filter="url(#drop)">
+    <ellipse cx="402" cy="267" rx="183" ry="100" stroke="url(#roseMetal)" stroke-width="10" transform="rotate(-24 402 267)"/>
+    <ellipse cx="402" cy="267" rx="211" ry="118" stroke="url(#titanium)" stroke-width="4" opacity=".85" transform="rotate(26 402 267)"/>
+    <ellipse cx="402" cy="267" rx="198" ry="123" stroke="#4ad5df" stroke-width="2.5" opacity=".8" transform="rotate(63 402 267)"/>
+  </g>
+  <g filter="url(#drop)">
+    <path d="M245 354 560 354 610 385 195 385Z" fill="url(#plinthTop)" stroke="#d9e1f2" stroke-opacity=".65"/>
+    <path d="M195 385 610 385 584 420 221 420Z" fill="url(#plinthSide)" stroke="#aebbd7" stroke-opacity=".45"/>
+    <path d="M245 354 560 354 540 368 265 368Z" fill="#f6f8ff" opacity=".4"/>
+    <ellipse cx="402" cy="353" rx="157" ry="36" fill="url(#plinthTop)" stroke="#e5eaff" stroke-opacity=".7"/>
+    <ellipse cx="402" cy="358" rx="132" ry="25" fill="#151d30" stroke="#4ad5df" stroke-opacity=".25"/>
+  </g>
+  <g filter="url(#drop)">
+    <path d="M402 102 462 190 432 307 402 345 372 307 342 190Z" fill="url(#violetCrystal)" stroke="#e4d7ff" stroke-width="2" stroke-opacity=".75"/>
+    <path d="M402 102 402 345 372 307 342 190Z" fill="#d5c7ff" opacity=".22"/>
+    <path d="M402 102 462 190 402 216Z" fill="#fff" opacity=".42"/>
+    <path d="M402 216 462 190 432 307 402 345Z" fill="#4ad5df" opacity=".18"/>
+    <path d="M342 190 402 216 372 307Z" fill="#42206e" opacity=".42"/>
+    <path d="M402 102 462 190 402 216 342 190Z" fill="url(#crystalFacet)" opacity=".8"/>
+    <path d="M372 307 402 216 432 307 402 345Z" fill="#251347" opacity=".48"/>
+    <path d="M385 130 402 110 418 132 402 196Z" fill="#fff" opacity=".45"/>
+  </g>
+  <g filter="url(#drop)">
+    <circle cx="218" cy="251" r="24" fill="url(#roseSphere)"/>
+    <ellipse cx="210" cy="242" rx="8" ry="5" fill="#fff" opacity=".7" transform="rotate(-28 210 242)"/>
+    <circle cx="586" cy="274" r="19" fill="url(#cyanSphere)"/>
+    <ellipse cx="580" cy="267" rx="7" ry="4" fill="#fff" opacity=".74" transform="rotate(-28 580 267)"/>
+    <circle cx="533" cy="165" r="16" fill="url(#goldSphere)"/>
+    <ellipse cx="528" cy="159" rx="6" ry="3.5" fill="#fff" opacity=".75" transform="rotate(-25 528 159)"/>
+  </g>
+  <g transform="translate(138 136) rotate(-13)" filter="url(#drop)">
+    <rect x="0" y="0" width="104" height="72" rx="13" fill="url(#glass)" stroke="#d8d9ff" stroke-opacity=".65"/>
+    <path d="M14 17H90" stroke="#fff" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/>
+    <path d="M14 31H68" stroke="#b9a4ff" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/>
+    <path d="M14 47H80" stroke="#4ad5df" stroke-opacity=".6" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="84" cy="57" r="5" fill="#ff4d86"/>
+  </g>
+  <g opacity=".72">
+    <circle cx="624" cy="133" r="2" fill="#f6c86a"/><circle cx="178" cy="312" r="2.5" fill="#4ad5df"/>
+    <circle cx="606" cy="354" r="2" fill="#c8b5ff"/><circle cx="302" cy="114" r="2" fill="#ff8eb4"/>
+  </g>
+</svg>
