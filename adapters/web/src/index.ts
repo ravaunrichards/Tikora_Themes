@@ -1,5 +1,5 @@
-import { resolveTheme, type ResolveThemeOptions, type ResolvedTheme } from '../../../packages/theme-engine/src'
-import type { ThemeManifest } from '../../../packages/theme-schema/src'
+import { resolveTheme, type ResolveThemeOptions, type ResolvedTheme } from '../../../packages/theme-engine/src/index.js'
+import type { ThemeManifest } from '../../../packages/theme-schema/src/types.js'
 
 export interface ApplyThemeOptions extends ResolveThemeOptions {
   target?: HTMLElement
