@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tikora-smoked-glass",
+  "name": "Smoked Glass",
+  "shader": "glTF-2.0-metallic-roughness",
+  "material": {
+    "baseColorFactor": [
+      45,
+      53,
+      89,
+      190
+    ],
+    "metallicFactor": 0.28,
+    "roughnessFactor": 0.09,
+    "alphaMode": "BLEND",
+    "doubleSided": true
+  },
+  "textures": [],
+  "tags": [
+    "glass",
+    "translucent",
+    "overlay"
+  ],
+  "notes": "Original TIKORA PBR preset. Values are starting points; validate appearance under the target environment lighting before release."
+}
