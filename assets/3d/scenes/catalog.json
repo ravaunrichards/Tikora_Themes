@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "sceneCount": 4,
+  "entries": [
+    {
+      "id": "tikora-scene-obsidian-studio-v1",
+      "path": "assets/3d/scenes/obsidian-studio.scene.json"
+    },
+    {
+      "id": "tikora-scene-glass-atrium-v1",
+      "path": "assets/3d/scenes/glass-atrium.scene.json"
+    },
+    {
+      "id": "tikora-scene-luxury-showroom-v1",
+      "path": "assets/3d/scenes/luxury-showroom.scene.json"
+    },
+    {
+      "id": "tikora-scene-aurora-stage-v1",
+      "path": "assets/3d/scenes/aurora-stage.scene.json"
+    }
+  ]
+}
