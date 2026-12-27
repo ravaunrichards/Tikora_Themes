@@ -2,7 +2,7 @@
 
 A dedicated, platform-aware theme library for TIKORA. This repository is the source of truth for theme definitions, design tokens, theme previews, visual assets, customization rules, and platform adapters.
 
-> **Repository status:** Foundation and architecture setup. Production theme packs, the theme engine, the customization studio, and platform integrations are not yet implemented.
+> **Repository status:** Active implementation. The theme schema, engine, web adapter, starter Theme Studio, fifteen theme manifests, and initial 3D asset catalogs are present. This is not a production release until the remaining functional, integration, visual, accessibility, and CI gates in `docs/roadmap/completion-checklist.md` pass.
 
 ## Product goals
 
@@ -73,7 +73,7 @@ Directories will be introduced as their implementation begins; empty or speculat
 
 ## Development status
 
-The current work establishes the repository architecture and contribution standards. A feature is not considered complete until its implementation, documentation, tests, accessibility checks, asset records, and integration verification have passed.
+The current repository contains working theme infrastructure and a starter Studio. A feature is not considered complete until its implementation, documentation, tests, accessibility checks, asset records, and integration verification have passed.
 
 See [the implementation phases](docs/roadmap/phase-plan.md) for the delivery sequence.
 
