@@ -76,3 +76,31 @@ Directories will be introduced as their implementation begins; empty or speculat
 The current work establishes the repository architecture and contribution standards. A feature is not considered complete until its implementation, documentation, tests, accessibility checks, asset records, and integration verification have passed.
 
 See [the implementation phases](docs/roadmap/phase-plan.md) for the delivery sequence.
+
+
+## Current implementation status
+
+The repository has a working React, TypeScript, and Vite Theme Studio, a schema-backed theme manifest engine, a web adapter for TIKORA's existing `--tk-` semantic CSS tokens, and a fifteen-family starter catalogue.
+
+- **3 reference themes:** TIKORA Dark, TIKORA Light, and TIKORA AMOLED, based on inspected host design-system values.
+- **12 draft concepts:** Glass Horizon, Titanium Prism, Obsidian Atelier, Quiet Canvas, Aurora Spectrum, Verdant Grove, Circuit Neon, Arcade Night, Creator Studio, Winter Frost, Accessible Balanced, and Contrast Pro.
+- **Initial 3D model:** TIKORA Prism Emblem in glTF 2.0 with embedded PBR material data and a reproducible generator script.
+- **Automation:** GitHub Actions quality workflow for Node.js 24 and 26, with type, test, catalog, manifest, and asset validation commands.
+
+Draft themes are review material, not released themes. The initial 3D emblem is a concept asset; the wider 3D collection, preview renders, higher-detail variants, and device-performance reviews remain in progress. The repository is not yet integrated into the live TIKORA navigation/settings flow. The host's global preference persistence contract must be verified before connecting saved theme preferences.
+
+Run locally with Node.js 24 or 26:
+
+```bash
+npm install
+npm run quality
+npm run build
+npm run dev
+```
+
+Generate the initial 3D model with Python:
+
+```bash
+python -m pip install -r tools/3d/requirements.txt
+python tools/3d/generate_tikora_prism_emblem.py
+```
