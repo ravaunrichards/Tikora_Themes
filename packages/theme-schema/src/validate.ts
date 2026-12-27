@@ -1,4 +1,4 @@
-import { THEME_CATEGORY_IDS, type ThemeManifest } from './types'
+import { THEME_CATEGORY_IDS, type ThemeManifest } from './types.js'
 
 export interface ThemeValidationResult {
   valid: boolean
