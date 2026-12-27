@@ -1,0 +1,69 @@
+{
+  "id": "tikora-theme-category-icon-library-v1",
+  "name": "TIKORA Theme Category Icon Library",
+  "assetType": "theme-category-icon-library",
+  "status": "concept",
+  "source": {
+    "creatorOrProvider": "Original category-specific SVG artwork authored for TIKORA",
+    "sourceReference": "assets/3d/icons/catalog.json",
+    "generated": true
+  },
+  "rights": {
+    "status": "internal-project-asset",
+    "licenseOrPermission": "Original vector artwork authored for this TIKORA repository.",
+    "commercialUse": "Review repository distribution policy before release.",
+    "modificationAllowed": true
+  },
+  "files": {
+    "source": [
+      "assets/3d/icons/catalog.json"
+    ],
+    "runtime": [
+      "assets/3d/icons/theme-icon-dark-v1.svg",
+      "assets/3d/icons/theme-icon-light-v1.svg",
+      "assets/3d/icons/theme-icon-amoled-v1.svg",
+      "assets/3d/icons/theme-icon-glassmorphism-v1.svg",
+      "assets/3d/icons/theme-icon-3d-realistic-v1.svg",
+      "assets/3d/icons/theme-icon-luxury-v1.svg",
+      "assets/3d/icons/theme-icon-minimalist-v1.svg",
+      "assets/3d/icons/theme-icon-gradient-v1.svg",
+      "assets/3d/icons/theme-icon-nature-v1.svg",
+      "assets/3d/icons/theme-icon-futuristic-v1.svg",
+      "assets/3d/icons/theme-icon-gaming-v1.svg",
+      "assets/3d/icons/theme-icon-creator-v1.svg",
+      "assets/3d/icons/theme-icon-seasonal-v1.svg",
+      "assets/3d/icons/theme-icon-accessibility-v1.svg",
+      "assets/3d/icons/theme-icon-high-contrast-v1.svg"
+    ],
+    "previews": []
+  },
+  "technical": {
+    "format": "SVG",
+    "iconCount": 15,
+    "dimensions": "128x128",
+    "style": "TIKORA dark titanium and category-specific 3D-style glyphs"
+  },
+  "usage": {
+    "themeIds": [
+      "tikora-dark",
+      "tikora-light",
+      "tikora-amoled",
+      "tikora-glass-horizon",
+      "tikora-titanium-prism",
+      "tikora-obsidian-atelier",
+      "tikora-quiet-canvas",
+      "tikora-aurora-spectrum",
+      "tikora-verdant-grove",
+      "tikora-circuit-neon",
+      "tikora-arcade-night",
+      "tikora-creator-studio",
+      "tikora-winter-frost",
+      "tikora-accessible-balanced",
+      "tikora-contrast-pro"
+    ],
+    "intendedPlatforms": [
+      "web",
+      "android"
+    ]
+  }
+}
