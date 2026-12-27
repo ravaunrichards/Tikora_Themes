@@ -1,4 +1,4 @@
-import type { ThemeManifest } from '../../theme-schema/src'
+import type { ThemeManifest } from '../../theme-schema/src/types.js'
 
 export type ThemeCssVariables = Record<string, string>
 
