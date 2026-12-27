@@ -1,0 +1,51 @@
+{
+  "id": "tikora-pbr-material-library-v1",
+  "name": "TIKORA PBR Material Library",
+  "assetType": "pbr-material-library",
+  "status": "concept",
+  "source": {
+    "creatorOrProvider": "Original PBR preset definitions authored for TIKORA",
+    "sourceReference": "assets/3d/materials/catalog.json",
+    "generated": true
+  },
+  "rights": {
+    "status": "internal-project-asset",
+    "licenseOrPermission": "Original material presets authored for this TIKORA repository.",
+    "commercialUse": "Review repository distribution policy before release.",
+    "modificationAllowed": true
+  },
+  "files": {
+    "source": [
+      "assets/3d/materials/catalog.json"
+    ],
+    "runtime": [
+      "assets/3d/materials/titanium-satin.pbr.json",
+      "assets/3d/materials/chrome-polished.pbr.json",
+      "assets/3d/materials/rose-polished-alloy.pbr.json",
+      "assets/3d/materials/violet-crystal-alloy.pbr.json",
+      "assets/3d/materials/cyan-polished-alloy.pbr.json",
+      "assets/3d/materials/champagne-gold.pbr.json",
+      "assets/3d/materials/smoked-glass.pbr.json"
+    ],
+    "previews": []
+  },
+  "technical": {
+    "format": "glTF 2.0 metallic-roughness parameter presets",
+    "materialCount": 7,
+    "textureDependencies": 0
+  },
+  "usage": {
+    "themeIds": [
+      "tikora-titanium-prism",
+      "tikora-obsidian-atelier",
+      "tikora-glass-horizon",
+      "tikora-circuit-neon",
+      "tikora-arcade-night",
+      "tikora-creator-studio"
+    ],
+    "intendedPlatforms": [
+      "web",
+      "android"
+    ]
+  }
+}
