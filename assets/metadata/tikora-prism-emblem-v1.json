@@ -1,0 +1,47 @@
+{
+  "id": "tikora-prism-emblem-v1",
+  "name": "TIKORA Prism Emblem",
+  "assetType": "pbr-3d-model",
+  "status": "concept",
+  "source": {
+    "creatorOrProvider": "Original procedural model generated for TIKORA using Trimesh",
+    "sourceReference": "tools/3d/generate_tikora_prism_emblem.py",
+    "generated": true
+  },
+  "rights": {
+    "status": "internal-project-asset",
+    "licenseOrPermission": "Original procedural project asset; review repository license before external redistribution.",
+    "attribution": "No third-party asset attribution recorded.",
+    "commercialUse": "Review repository distribution policy before release.",
+    "modificationAllowed": true
+  },
+  "files": {
+    "source": [
+      "tools/3d/generate_tikora_prism_emblem.py"
+    ],
+    "runtime": [
+      "assets/3d/models/tikora-prism-emblem-v1.gltf"
+    ],
+    "previews": []
+  },
+  "technical": {
+    "dimensionsOrScale": "Scene scale in meters; single mesh with 152 vertices and embedded glTF buffer.",
+    "textureFormats": [],
+    "optimizationNotes": "Low-poly PBR geometry, embedded buffer, vertex-color accents, single unified mesh. Add higher-detail and device-specific variants only after profiling."
+  },
+  "usage": {
+    "themeIds": [
+      "tikora-dark",
+      "tikora-amoled"
+    ],
+    "intendedPlatforms": [
+      "web",
+      "android"
+    ],
+    "accessibilityDescription": "Decorative TIKORA prism emblem; never use as the sole carrier of information or a required control."
+  },
+  "dates": {
+    "created": "2026-12-26",
+    "reviewed": null
+  }
+}
