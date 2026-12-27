@@ -1,5 +1,6 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { applyThemeToDocument } from '../adapters/web/src/index.js'
+import { assertThemeManifest } from '../packages/theme-schema/src/index.js'
 import type { ThemeManifest } from '../packages/theme-schema/src/types.js'
 import { themeLibrary } from './theme-library'
 import prismPreview from '../assets/3d/previews/tikora-prism-emblem-v1.svg'
@@ -56,23 +57,79 @@ function ThemeCard({
 }
 
 function App() {
-  const [selectedId, setSelectedId] = useState('tikora-dark')
+  const [selectedId, setSelectedId] = useState(() => localStorage.getItem('tikora-themes.selected') ?? 'tikora-dark')
   const [activeCollection, setActiveCollection] = useState('All collections')
   const [query, setQuery] = useState('')
-  const selectedTheme = useMemo(
-    () => themeLibrary.find((theme) => theme.id === selectedId) ?? themeLibrary[0],
-    [selectedId],
+  const [favorites, setFavorites] = useState<string[]>(() => {
+    try { return JSON.parse(localStorage.getItem('tikora-themes.favorites') ?? '[]') as string[] } catch { return [] }
+  })
+  const [importedTheme, setImportedTheme] = useState<ThemeManifest | null>(null)
+  const [accent, setAccent] = useState('#8B78FF')
+  const importInput = useRef<HTMLInputElement>(null)
+  const availableThemes = useMemo(
+    () => importedTheme && !themeLibrary.some((theme) => theme.id === importedTheme.id)
+      ? [...themeLibrary, importedTheme] : themeLibrary,
+    [importedTheme],
   )
+  const selectedTheme = useMemo(
+    () => availableThemes.find((theme) => theme.id === selectedId) ?? themeLibrary[0],
+    [availableThemes, selectedId],
+  )
+  const previewTheme = useMemo<ThemeManifest>(() => ({
+    ...selectedTheme,
+    tokens: {
+      ...selectedTheme.tokens,
+      color: { ...selectedTheme.tokens.color, brand: { ...selectedTheme.tokens.color.brand, violet: accent } },
+    },
+  }), [selectedTheme, accent])
+
+  useEffect(() => {
+    localStorage.setItem('tikora-themes.selected', selectedId)
+    localStorage.setItem('tikora-themes.favorites', JSON.stringify(favorites))
+  }, [selectedId, favorites])
+
+  useEffect(() => {
+    setAccent(selectedTheme.tokens.color.brand.violet)
+  }, [selectedTheme])
 
   useEffect(() => {
     const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
-    return applyThemeToDocument(selectedTheme, {
+    return applyThemeToDocument(previewTheme, {
       platform: 'web',
       preferences: { reduceMotion },
     })
-  }, [selectedTheme])
+  }, [previewTheme])
 
-  const filteredThemes = themeLibrary.filter((theme) => {
+  const toggleFavorite = () => setFavorites((current) =>
+    current.includes(selectedTheme.id) ? current.filter((id) => id !== selectedTheme.id) : [...current, selectedTheme.id],
+  )
+
+  const exportTheme = () => {
+    const blob = new Blob([JSON.stringify(previewTheme, null, 2)], { type: 'application/json' })
+    const url = URL.createObjectURL(blob)
+    const anchor = document.createElement('a')
+    anchor.href = url
+    anchor.download = `${previewTheme.id}.json`
+    anchor.click()
+    URL.revokeObjectURL(url)
+  }
+
+  const importTheme = async (file?: File) => {
+    if (!file) return
+    try {
+      if (file.size > 1024 * 1024) throw new Error('Theme file must be 1 MB or smaller.')
+      const manifest = JSON.parse(await file.text()) as ThemeManifest
+      assertThemeManifest(manifest)
+      setImportedTheme(manifest)
+      setSelectedId(manifest.id)
+      setActiveCollection('All collections')
+      setQuery('')
+    } catch (error) {
+      window.alert(error instanceof Error ? error.message : 'The theme file could not be imported.')
+    }
+  }
+
+  const filteredThemes = availableThemes.filter((theme) => {
     const matchesQuery = `${theme.name} ${theme.description} ${theme.category}`
       .toLowerCase()
       .includes(query.toLowerCase())
@@ -198,6 +255,13 @@ function App() {
                 <div className="device-preview__nav"><i /><i /><i /><i /><i /></div>
               </div>
               <div className="preview-panel__footer"><strong>{selectedTheme.name}</strong><span>{selectedTheme.baseMode.toUpperCase()} · {selectedTheme.id}</span></div>
+              <div className="studio-actions" aria-label="Theme actions">
+                <label className="studio-actions__color">Accent <input aria-label="Custom accent color" type="color" value={accent} onChange={(event) => setAccent(event.target.value)} /></label>
+                <button type="button" onClick={toggleFavorite}>{favorites.includes(selectedTheme.id) ? '★ Saved favorite' : '☆ Add favorite'}</button>
+                <button type="button" onClick={exportTheme}>Export JSON</button>
+                <button type="button" onClick={() => importInput.current?.click()}>Import theme</button>
+                <input ref={importInput} hidden type="file" accept="application/json,.json" onChange={(event) => { void importTheme(event.target.files?.[0]); event.currentTarget.value = '' }} />
+              </div>
             </div>
           </section>
 
