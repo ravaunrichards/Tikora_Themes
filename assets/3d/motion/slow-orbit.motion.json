@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tikora-motion-slow-orbit-v1",
+  "name": "Slow Orbit",
+  "type": "3d-motion-preset",
+  "animation": {
+    "durationMs": 12000,
+    "loop": true,
+    "easing": "linear",
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "degrees": 360,
+    "distanceMeters": 0,
+    "maxOffsetPx": 0
+  },
+  "accessibility": {
+    "reducedMotionFallback": "static",
+    "disableWhenReducedMotion": true
+  },
+  "performance": {
+    "maxFps": 30
+  }
+}
