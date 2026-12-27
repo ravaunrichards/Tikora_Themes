@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tikora-titanium-satin",
+  "name": "Satin Dark Titanium",
+  "shader": "glTF-2.0-metallic-roughness",
+  "material": {
+    "baseColorFactor": [
+      58,
+      67,
+      88,
+      255
+    ],
+    "metallicFactor": 0.94,
+    "roughnessFactor": 0.24,
+    "alphaMode": "OPAQUE",
+    "doubleSided": true
+  },
+  "textures": [],
+  "tags": [
+    "titanium",
+    "dark",
+    "satin"
+  ],
+  "notes": "Original TIKORA PBR preset. Values are starting points; validate appearance under the target environment lighting before release."
+}
