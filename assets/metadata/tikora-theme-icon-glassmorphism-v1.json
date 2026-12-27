@@ -1,0 +1,42 @@
+{
+  "id": "tikora-theme-icon-glassmorphism-v1",
+  "name": "TIKORA Glassmorphism Theme Icon",
+  "assetType": "3d-style-vector-icon",
+  "status": "concept",
+  "source": {
+    "creatorOrProvider": "Original TIKORA vector artwork",
+    "sourceReference": "assets/3d/icons/theme-icon-glassmorphism-v1.svg",
+    "generated": true
+  },
+  "rights": {
+    "status": "internal-project-asset",
+    "licenseOrPermission": "Original vector artwork authored for this TIKORA repository.",
+    "attribution": "No third-party artwork or icon set used.",
+    "commercialUse": "Review repository distribution policy before release.",
+    "modificationAllowed": true
+  },
+  "files": {
+    "source": [],
+    "runtime": [
+      "assets/3d/icons/theme-icon-glassmorphism-v1.svg"
+    ],
+    "previews": [
+      "assets/3d/icons/theme-icon-glassmorphism-v1.svg"
+    ]
+  },
+  "technical": {
+    "format": "SVG",
+    "dimensions": "128x128",
+    "notes": "Transparent background; metallic beveled tile, specular highlight, and category-specific 3D-style glyph."
+  },
+  "usage": {
+    "themeIds": [
+      "tikora-glass-horizon"
+    ],
+    "intendedPlatforms": [
+      "web",
+      "android"
+    ],
+    "accessibilityDescription": "TIKORA Glassmorphism theme category icon."
+  }
+}
