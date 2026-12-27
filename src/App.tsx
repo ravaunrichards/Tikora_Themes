@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { applyThemeToDocument } from '../adapters/web/src/index.js'
 import type { ThemeManifest } from '../packages/theme-schema/src/types.js'
 import { themeLibrary } from './theme-library'
+import prismPreview from '../assets/3d/previews/tikora-prism-emblem-v1.svg'
 
 const collections = [
   'Dark', 'Light', 'AMOLED', 'Glassmorphism', '3D Realistic', 'Luxury',
@@ -117,7 +118,7 @@ function App() {
               <p>Explore refined visual systems, preview the details, and shape a consistent experience across the TIKORA ecosystem.</p>
               <a className="hero__link" href="#library">Explore the library <span>↘</span></a>
             </div>
-            <div className="hero__art" aria-hidden="true">
+            <div className="hero__art" aria-hidden="true">\n              <img className="hero__render" src={prismPreview} alt="" />
               <div className="hero__ring hero__ring--outer" />
               <div className="hero__ring hero__ring--inner" />
               <div className="hero__orb hero__orb--violet" />
