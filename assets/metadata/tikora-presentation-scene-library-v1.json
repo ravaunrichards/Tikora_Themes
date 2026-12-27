@@ -1,0 +1,45 @@
+{
+  "id": "tikora-presentation-scene-library-v1",
+  "name": "TIKORA 3D Presentation Scene Library",
+  "assetType": "3d-scene-library",
+  "status": "concept",
+  "source": {
+    "creatorOrProvider": "Original scene configuration authored for TIKORA",
+    "sourceReference": "assets/3d/scenes/",
+    "generated": true
+  },
+  "rights": {
+    "status": "internal-project-asset",
+    "licenseOrPermission": "Original configuration assets authored for this TIKORA repository.",
+    "commercialUse": "Review repository distribution policy before release.",
+    "modificationAllowed": true
+  },
+  "files": {
+    "source": [],
+    "runtime": [
+      "assets/3d/scenes/obsidian-studio.scene.json",
+      "assets/3d/scenes/glass-atrium.scene.json",
+      "assets/3d/scenes/luxury-showroom.scene.json",
+      "assets/3d/scenes/aurora-stage.scene.json"
+    ],
+    "previews": []
+  },
+  "technical": {
+    "format": "JSON scene profiles",
+    "sceneCount": 4,
+    "renderer": "engine-neutral presentation configuration"
+  },
+  "usage": {
+    "themeIds": [
+      "tikora-titanium-prism",
+      "tikora-obsidian-atelier",
+      "tikora-glass-horizon",
+      "tikora-circuit-neon",
+      "tikora-creator-studio"
+    ],
+    "intendedPlatforms": [
+      "web",
+      "android"
+    ]
+  }
+}
