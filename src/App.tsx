@@ -260,7 +260,7 @@ function App() {
               </div>
               <div className="preview-panel__footer"><strong>{selectedTheme.name}</strong><span>{selectedTheme.baseMode.toUpperCase()} · {selectedTheme.id}</span></div>
               <div className="studio-actions" aria-label="Theme actions">
-                <label className="studio-actions__color">Accent <input aria-label="Custom accent color" type="color" value={accent} onChange={(event) => setAccent(event.target.value)} /></label>
+                <label className="studio-actions__color">Accent <input aria-label="Custom accent color" type="color" value={accent} onChange={(event) => { const value = event.target.value; setAccent(value); setCustomAccents((current) => ({ ...current, [selectedTheme.id]: value })) }} /></label>
                 <button type="button" onClick={toggleFavorite}>{favorites.includes(selectedTheme.id) ? '★ Saved favorite' : '☆ Add favorite'}</button>
                 <button type="button" onClick={exportTheme}>Export JSON</button>
                 <button type="button" onClick={() => importInput.current?.click()}>Import theme</button>
