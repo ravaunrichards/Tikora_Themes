@@ -23,8 +23,8 @@
       },
       "text": {
         "primary": "#F8FAFC",
-        "secondary": "#94A3B8",
-        "muted": "#94A3B8"
+        "secondary": "#334155",
+        "muted": "#526274"
       },
       "surface": {
         "canvas": "#F1F5F9",
