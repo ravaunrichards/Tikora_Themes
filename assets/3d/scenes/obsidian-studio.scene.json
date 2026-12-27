@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tikora-scene-obsidian-studio-v1",
+  "name": "Obsidian Studio",
+  "type": "3d-presentation-scene",
+  "units": {
+    "distance": "meters",
+    "lightIntensity": "relative"
+  },
+  "environment": {
+    "background": "#080A15",
+    "ambientIntensity": 0.42,
+    "exposure": 1.08
+  },
+  "camera": {
+    "projection": "orthographic",
+    "position": [
+      3.4,
+      2.6,
+      4.8
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "scale": 3.8
+  },
+  "lights": [
+    {
+      "type": "area",
+      "position": [
+        -3,
+        4,
+        4
+      ],
+      "intensity": 3.2,
+      "color": "#F2F4FF",
+      "size": 4
+    },
+    {
+      "type": "area",
+      "position": [
+        3,
+        1,
+        2
+      ],
+      "intensity": 2.1,
+      "color": "#9C75FF",
+      "size": 3
+    },
+    {
+      "type": "area",
+      "position": [
+        0,
+        -2,
+        -3
+      ],
+      "intensity": 1.5,
+      "color": "#4AD5DF",
+      "size": 2
+    }
+  ],
+  "postProcessing": {
+    "bloom": 0.12,
+    "vignette": 0.18,
+    "ambientOcclusion": true
+  },
+  "performance": {
+    "maxPixelRatio": 2,
+    "shadows": "soft",
+    "mobileQuality": "medium"
+  },
+  "notes": "Presentation profile for future model preview rendering. Validate with the selected rendering engine before release."
+}
