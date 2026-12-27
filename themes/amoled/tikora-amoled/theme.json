@@ -10,8 +10,7 @@
     "themeEngine": ">=1.0.0",
     "platforms": [
       "web",
-      "android",
-      "ios"
+      "android"
     ]
   },
   "tokens": {
