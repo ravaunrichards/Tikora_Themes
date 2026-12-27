@@ -1,0 +1,119 @@
+{
+  "sourceRepository": "ravaunrichards/Tikora",
+  "sourceFiles": [
+    "README.md",
+    "package.json",
+    "src/main.tsx",
+    "src/design-system.css",
+    "src/styles.css",
+    "src/App.tsx"
+  ],
+  "status": "observed-baseline-not-final-contract",
+  "observedStack": {
+    "frontend": "React 19.3",
+    "language": "TypeScript",
+    "bundler": "Vite 8.4",
+    "runtime": "Node.js 24 or later",
+    "mobile": "Capacitor is imported by the host application",
+    "backend": [
+      "Supabase",
+      "LiveKit"
+    ]
+  },
+  "currentDesignTokens": {
+    "brand": {
+      "rose": "#ff4d86",
+      "violet": "#9c75ff",
+      "cyan": "#4ad5df",
+      "gold": "#f6c86a"
+    },
+    "spacingPx": {
+      "1": 4,
+      "2": 8,
+      "3": 12,
+      "4": 16,
+      "5": 20,
+      "6": 24,
+      "8": 32,
+      "10": 40
+    },
+    "radiusPx": {
+      "sm": 8,
+      "md": 12,
+      "lg": 18,
+      "xl": 24
+    },
+    "motionMs": {
+      "fast": 140,
+      "standard": 200
+    },
+    "typography": {
+      "body": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif",
+      "display": "Inter, ui-sans-serif, system-ui, sans-serif"
+    },
+    "darkDefault": {
+      "textPrimary": "#f5f6ff",
+      "textSecondary": "#aeb7d0",
+      "textMuted": "#8791ad",
+      "canvas": "#080a15",
+      "raised": "#101426",
+      "elevated": "#151b30",
+      "overlay": "rgba(12,16,32,.94)",
+      "border": "rgba(190,203,255,.12)",
+      "focusRing": "#4ad5df",
+      "cardShadow": "0 12px 34px rgba(0,0,0,.18)"
+    },
+    "light": {
+      "textPrimary": "#171b2b",
+      "textSecondary": "#4e5871",
+      "textMuted": "#68718a",
+      "canvas": "#eef1f8",
+      "raised": "#ffffff",
+      "elevated": "#f3f5fa",
+      "overlay": "rgba(248,250,255,.97)",
+      "border": "rgba(31,42,71,.14)",
+      "focusRing": "#4c59b8",
+      "cardShadow": "0 10px 28px rgba(31,42,71,.08)"
+    },
+    "amoled": {
+      "canvas": "#000000",
+      "raised": "#080808",
+      "elevated": "#101010",
+      "border": "rgba(255,255,255,.12)",
+      "cardShadow": "none"
+    }
+  },
+  "observedIntegration": {
+    "themeAttribute": "html[data-tikora-theme]",
+    "observedModes": [
+      "light",
+      "amoled"
+    ],
+    "existingSemanticPrefix": "--tk-",
+    "stylesheetsImportedByHost": [
+      "src/styles.css",
+      "src/design-system.css",
+      "src/ui-ux-primitives.css",
+      "src/premium-experience.css",
+      "src/device-compatibility.css"
+    ],
+    "profileAppearanceIsSeparate": {
+      "field": "profiles.profile_theme",
+      "values": [
+        "ocean",
+        "sunset",
+        "midnight",
+        "forest"
+      ],
+      "note": "These are creator-profile presentation choices, not proof of a global application theme setting."
+    },
+    "openQuestion": "A global theme selection and persistence flow has not yet been verified in the host source. Inspect it before wiring persistence."
+  },
+  "integrationRules": [
+    "Do not replace the existing design system wholesale.",
+    "Map the theme engine to existing --tk- semantic custom properties where possible.",
+    "Preserve legacy CSS aliases until a verified migration is planned.",
+    "Do not conflate global app appearance with creator profile themes or wallpaper selection.",
+    "Reuse TIKORA session and existing settings persistence; do not add a second login."
+  ]
+}
