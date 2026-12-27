@@ -1,0 +1,37 @@
+{
+  "id": "replace-with-stable-kebab-case-id",
+  "name": "Human-readable asset name",
+  "assetType": "3d-icon",
+  "status": "draft",
+  "source": {
+    "creatorOrProvider": "Required",
+    "sourceReference": "Required",
+    "generated": false
+  },
+  "rights": {
+    "status": "unreviewed",
+    "licenseOrPermission": "Required before distribution",
+    "attribution": "Required if applicable",
+    "commercialUse": "unconfirmed",
+    "modificationAllowed": "unconfirmed"
+  },
+  "files": {
+    "source": [],
+    "runtime": [],
+    "previews": []
+  },
+  "technical": {
+    "dimensionsOrScale": "Required",
+    "textureFormats": [],
+    "optimizationNotes": ""
+  },
+  "usage": {
+    "themeIds": [],
+    "intendedPlatforms": [],
+    "accessibilityDescription": ""
+  },
+  "dates": {
+    "created": "YYYY-MM-DD",
+    "reviewed": null
+  }
+}
