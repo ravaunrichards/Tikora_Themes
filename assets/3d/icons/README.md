@@ -1,3 +1,7 @@
-# 3D Icons
+# Theme Category Icons
 
-Store premium 3D icon source files and optimized exports. Icons must remain recognizable at their intended UI size, use consistent camera and lighting rules, and include flat or simplified fallbacks where required for accessibility and performance.
+Fifteen original metallic 3D-style SVG icon assets are included, one for each theme family. They are lightweight vector presentation assets for catalog tiles, collection selectors, and device-scale UI.
+
+All icons use a consistent TIKORA dark-titanium tile, beveled metallic edge, specular highlight, and a category-specific visual symbol. Each icon has a stable asset ID and an individual record in `assets/metadata/`.
+
+These are vector UI assets, not animated or editable 3D mesh models. The reusable 3D geometry is stored under `assets/3d/models/`.
