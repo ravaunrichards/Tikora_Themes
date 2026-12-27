@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tikora-circuit-neon",
+  "name": "TIKORA Circuit Neon",
+  "version": "0.1.0",
+  "category": "futuristic",
+  "description": "Draft Circuit Neon theme concept for TIKORA. Requires visual, contrast, and device review before publication.",
+  "baseMode": "dark",
+  "compatibility": {
+    "themeEngine": ">=1.0.0",
+    "platforms": [
+      "web",
+      "android"
+    ]
+  },
+  "tokens": {
+    "color": {
+      "brand": {
+        "rose": "#50E4EF",
+        "violet": "#8B78FF",
+        "cyan": "#8B78FF",
+        "gold": "#50E4EF"
+      },
+      "text": {
+        "primary": "#DFFBFF",
+        "secondary": "#8B78FF",
+        "muted": "#8B78FF"
+      },
+      "surface": {
+        "canvas": "#071321",
+        "raised": "#10283A",
+        "elevated": "#10283A",
+        "overlay": "#10283A"
+      },
+      "border": {
+        "subtle": "#8B78FF"
+      },
+      "focus": {
+        "ring": "#8B78FF"
+      }
+    },
+    "spacing": {
+      "1": 4,
+      "2": 8,
+      "3": 12,
+      "4": 16,
+      "5": 20,
+      "6": 24,
+      "8": 32,
+      "10": 40
+    },
+    "radius": {
+      "sm": 8,
+      "md": 12,
+      "lg": 18,
+      "xl": 24
+    },
+    "typography": {
+      "body": "Inter, ui-sans-serif, system-ui, sans-serif",
+      "display": "Inter, ui-sans-serif, system-ui, sans-serif"
+    },
+    "motion": {
+      "fast": 140,
+      "standard": 200,
+      "easeStandard": "cubic-bezier(.2,.75,.25,1)"
+    },
+    "elevation": {
+      "card": "0 12px 34px rgba(0,0,0,.18)"
+    }
+  },
+  "assets": [
+    "tikora-theme-icon-futuristic-v1",
+    "tikora-pbr-material-library-v1",
+    "tikora-procedural-texture-library-v1",
+    "tikora-presentation-scene-library-v1",
+    "tikora-3d-motion-library-v1",
+    "tikora-prism-emblem-v1"
+  ],
+  "metadata": {
+    "status": "draft",
+    "sourceRepository": "ravaunrichards/Tikora_Themes",
+    "tags": [
+      "futuristic",
+      "neon",
+      "tech"
+    ]
+  }
+}
