@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tikora-motion-highlight-sweep-v1",
+  "name": "Highlight Sweep",
+  "type": "3d-motion-preset",
+  "animation": {
+    "durationMs": 3200,
+    "loop": true,
+    "easing": "ease-in-out",
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "degrees": 18,
+    "distanceMeters": 0,
+    "maxOffsetPx": 0
+  },
+  "accessibility": {
+    "reducedMotionFallback": "static",
+    "disableWhenReducedMotion": true
+  },
+  "performance": {
+    "maxFps": 30
+  }
+}
