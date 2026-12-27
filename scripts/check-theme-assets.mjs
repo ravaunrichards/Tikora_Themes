@@ -142,5 +142,22 @@ if (materialCatalog.materials.length !== 7) {
   throw new Error(`Expected seven starter PBR materials, found ${materialCatalog.materials.length}.`)
 }
 
-console.log(`Theme assets valid: ${assetRecords.size} registered; ${referencedAssets.size} referenced; ${manifests.length} theme manifests; ${materialCatalog.materials.length} PBR materials.`)
+
+const textureCatalogPath = join(root, 'assets/3d/textures/catalog.json')
+const textureCatalog = JSON.parse(await readFile(textureCatalogPath, 'utf8'))
+if (textureCatalog.schemaVersion !== '1.0' || !Array.isArray(textureCatalog.entries)
+  || textureCatalog.textureCount !== textureCatalog.entries.length) {
+  throw new Error('TIKORA texture catalog has an unsupported or invalid schema.')
+}
+const textureIds = new Set()
+for (const texture of textureCatalog.entries) {
+  if (textureIds.has(texture.id)) throw new Error(`Duplicate texture ID: ${texture.id}`)
+  textureIds.add(texture.id)
+  await access(join(root, texture.path))
+}
+if (textureCatalog.entries.length !== 5) {
+  throw new Error(`Expected five starter surface textures, found ${textureCatalog.entries.length}.`)
+}
+
+console.log(`Theme assets valid: ${assetRecords.size} registered; ${referencedAssets.size} referenced; ${manifests.length} theme manifests; ${materialCatalog.materials.length} PBR materials; ${textureCatalog.entries.length} surface textures.`)
 console.log(`Validated glTF 2.0 PBR model: ${relative(root, modelPath)} (${positions.count} vertices, ${indices.count / 3} triangles, ${binary.length.toLocaleString()} embedded bytes).`)
