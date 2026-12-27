@@ -1,0 +1,45 @@
+{
+  "id": "tikora-3d-motion-library-v1",
+  "name": "TIKORA 3D Motion Presets",
+  "assetType": "3d-motion-library",
+  "status": "concept",
+  "source": {
+    "creatorOrProvider": "Original motion specifications authored for TIKORA",
+    "sourceReference": "assets/3d/motion/",
+    "generated": true
+  },
+  "rights": {
+    "status": "internal-project-asset",
+    "licenseOrPermission": "Original configuration assets authored for this TIKORA repository.",
+    "commercialUse": "Review repository distribution policy before release.",
+    "modificationAllowed": true
+  },
+  "files": {
+    "source": [],
+    "runtime": [
+      "assets/3d/motion/slow-orbit.motion.json",
+      "assets/3d/motion/hover-float.motion.json",
+      "assets/3d/motion/highlight-sweep.motion.json",
+      "assets/3d/motion/parallax-depth.motion.json"
+    ],
+    "previews": []
+  },
+  "technical": {
+    "format": "JSON motion profiles",
+    "presetCount": 4,
+    "accessibility": "All presets provide reduced-motion fallbacks."
+  },
+  "usage": {
+    "themeIds": [
+      "tikora-titanium-prism",
+      "tikora-obsidian-atelier",
+      "tikora-glass-horizon",
+      "tikora-circuit-neon",
+      "tikora-creator-studio"
+    ],
+    "intendedPlatforms": [
+      "web",
+      "android"
+    ]
+  }
+}
