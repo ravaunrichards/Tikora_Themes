@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tikora-obsidian-atelier",
+  "name": "TIKORA Obsidian Atelier",
+  "version": "0.1.0",
+  "category": "luxury",
+  "description": "Draft Obsidian Atelier theme concept for TIKORA. Requires visual, contrast, and device review before publication.",
+  "baseMode": "dark",
+  "compatibility": {
+    "themeEngine": ">=1.0.0",
+    "platforms": [
+      "web",
+      "android"
+    ]
+  },
+  "tokens": {
+    "color": {
+      "brand": {
+        "rose": "#E6C27A",
+        "violet": "#C8A45C",
+        "cyan": "#C8A45C",
+        "gold": "#E6C27A"
+      },
+      "text": {
+        "primary": "#FFF0C9",
+        "secondary": "#C8A45C",
+        "muted": "#C8A45C"
+      },
+      "surface": {
+        "canvas": "#090A0F",
+        "raised": "#17151B",
+        "elevated": "#17151B",
+        "overlay": "#17151B"
+      },
+      "border": {
+        "subtle": "#C8A45C"
+      },
+      "focus": {
+        "ring": "#C8A45C"
+      }
+    },
+    "spacing": {
+      "1": 4,
+      "2": 8,
+      "3": 12,
+      "4": 16,
+      "5": 20,
+      "6": 24,
+      "8": 32,
+      "10": 40
+    },
+    "radius": {
+      "sm": 8,
+      "md": 12,
+      "lg": 18,
+      "xl": 24
+    },
+    "typography": {
+      "body": "Inter, ui-sans-serif, system-ui, sans-serif",
+      "display": "Inter, ui-sans-serif, system-ui, sans-serif"
+    },
+    "motion": {
+      "fast": 140,
+      "standard": 200,
+      "easeStandard": "cubic-bezier(.2,.75,.25,1)"
+    },
+    "elevation": {
+      "card": "0 12px 34px rgba(0,0,0,.18)"
+    }
+  },
+  "assets": [
+    "tikora-theme-icon-luxury-v1",
+    "tikora-pbr-material-library-v1",
+    "tikora-procedural-texture-library-v1",
+    "tikora-presentation-scene-library-v1",
+    "tikora-3d-motion-library-v1",
+    "tikora-prism-emblem-v1"
+  ],
+  "metadata": {
+    "status": "draft",
+    "sourceRepository": "ravaunrichards/Tikora_Themes",
+    "tags": [
+      "luxury",
+      "gold",
+      "obsidian"
+    ]
+  }
+}
