@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0",
+  "materials": [
+    {
+      "id": "tikora-titanium-satin",
+      "path": "assets/3d/materials/titanium-satin.pbr.json",
+      "name": "Satin Dark Titanium"
+    },
+    {
+      "id": "tikora-chrome-polished",
+      "path": "assets/3d/materials/chrome-polished.pbr.json",
+      "name": "Polished Titanium Chrome"
+    },
+    {
+      "id": "tikora-rose-polished-alloy",
+      "path": "assets/3d/materials/rose-polished-alloy.pbr.json",
+      "name": "TIKORA Rose Polished Alloy"
+    },
+    {
+      "id": "tikora-violet-crystal-alloy",
+      "path": "assets/3d/materials/violet-crystal-alloy.pbr.json",
+      "name": "TIKORA Violet Crystal Alloy"
+    },
+    {
+      "id": "tikora-cyan-polished-alloy",
+      "path": "assets/3d/materials/cyan-polished-alloy.pbr.json",
+      "name": "TIKORA Cyan Polished Alloy"
+    },
+    {
+      "id": "tikora-champagne-gold",
+      "path": "assets/3d/materials/champagne-gold.pbr.json",
+      "name": "Champagne Gold Alloy"
+    },
+    {
+      "id": "tikora-smoked-glass",
+      "path": "assets/3d/materials/smoked-glass.pbr.json",
+      "name": "Smoked Glass"
+    }
+  ]
+}
