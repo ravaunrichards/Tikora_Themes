@@ -35,7 +35,7 @@ function ThemeCard({
           <span style={{ background: colors.brand.gold }} />
           <i style={{ background: colors.surface.elevated }} />
         </div>
-        <span className="theme-card__base-label">{theme.baseMode.toUpperCase()}</span>
+        <span className="theme-card__base-label">{theme.baseMode.toUpperCase()} · {theme.metadata.status.toUpperCase()}</span>
       </div>
       <div className="theme-card__meta">
         <div>
@@ -137,9 +137,9 @@ function App() {
             <div>
               <div className="eyebrow">CURATED STARTING POINTS</div>
               <h2>Theme library</h2>
-              <p>Three existing TIKORA appearance modes are loaded as reference manifests. New curated themes will be added after the design system is finalized.</p>
+              <p>The library includes the three existing TIKORA appearance modes plus twelve curated theme concepts. The new collections remain drafts until visual, accessibility, and device reviews are complete.</p>
             </div>
-            <div className="library-count"><strong>{themeLibrary.length.toString().padStart(2, '0')}</strong><span>REFERENCE THEMES</span></div>
+            <div className="library-count"><strong>{themeLibrary.length.toString().padStart(2, '0')}</strong><span>THEME CONCEPTS</span></div>
           </section>
 
           <div className="toolbar">
@@ -175,7 +175,7 @@ function App() {
                   <button key={collection} className={activeCollection === collection ? 'chip chip--active' : 'chip'} onClick={() => setActiveCollection(collection)}>{collection}</button>
                 ))}
               </div>
-              <p className="panel-footnote">The full category catalogue is defined. Additional theme packs are not yet published.</p>
+              <p className="panel-footnote">Fifteen theme families now have a starter concept. Draft collections still require final artwork, review, and release approval.</p>
             </div>
 
             <div className="preview-panel" id="preview">
