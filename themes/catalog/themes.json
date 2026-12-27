@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0",
+  "totalCategories": 15,
+  "totalThemePacks": 15,
+  "entries": [
+    {
+      "id": "tikora-dark",
+      "category": "dark",
+      "status": "reference",
+      "manifest": "themes/dark/tikora-dark/theme.json"
+    },
+    {
+      "id": "tikora-light",
+      "category": "light",
+      "status": "reference",
+      "manifest": "themes/light/tikora-light/theme.json"
+    },
+    {
+      "id": "tikora-amoled",
+      "category": "amoled",
+      "status": "reference",
+      "manifest": "themes/amoled/tikora-amoled/theme.json"
+    },
+    {
+      "id": "tikora-glass-horizon",
+      "category": "glassmorphism",
+      "status": "draft",
+      "manifest": "themes/glassmorphism/tikora-glass-horizon/theme.json"
+    },
+    {
+      "id": "tikora-titanium-prism",
+      "category": "3d-realistic",
+      "status": "draft",
+      "manifest": "themes/3d-realistic/tikora-titanium-prism/theme.json"
+    },
+    {
+      "id": "tikora-obsidian-atelier",
+      "category": "luxury",
+      "status": "draft",
+      "manifest": "themes/luxury/tikora-obsidian-atelier/theme.json"
+    },
+    {
+      "id": "tikora-quiet-canvas",
+      "category": "minimalist",
+      "status": "draft",
+      "manifest": "themes/minimalist/tikora-quiet-canvas/theme.json"
+    },
+    {
+      "id": "tikora-aurora-spectrum",
+      "category": "gradient",
+      "status": "draft",
+      "manifest": "themes/gradient/tikora-aurora-spectrum/theme.json"
+    },
+    {
+      "id": "tikora-verdant-grove",
+      "category": "nature",
+      "status": "draft",
+      "manifest": "themes/nature/tikora-verdant-grove/theme.json"
+    },
+    {
+      "id": "tikora-circuit-neon",
+      "category": "futuristic",
+      "status": "draft",
+      "manifest": "themes/futuristic/tikora-circuit-neon/theme.json"
+    },
+    {
+      "id": "tikora-arcade-night",
+      "category": "gaming",
+      "status": "draft",
+      "manifest": "themes/gaming/tikora-arcade-night/theme.json"
+    },
+    {
+      "id": "tikora-creator-studio",
+      "category": "creator",
+      "status": "draft",
+      "manifest": "themes/creator/tikora-creator-studio/theme.json"
+    },
+    {
+      "id": "tikora-winter-frost",
+      "category": "seasonal",
+      "status": "draft",
+      "manifest": "themes/seasonal/tikora-winter-frost/theme.json"
+    },
+    {
+      "id": "tikora-accessible-balanced",
+      "category": "accessibility",
+      "status": "draft",
+      "manifest": "themes/accessibility/tikora-accessible-balanced/theme.json"
+    },
+    {
+      "id": "tikora-contrast-pro",
+      "category": "high-contrast",
+      "status": "draft",
+      "manifest": "themes/high-contrast/tikora-contrast-pro/theme.json"
+    }
+  ]
+}
