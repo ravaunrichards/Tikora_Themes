@@ -15,7 +15,8 @@
     "test": "npm run build:types && node --test tests/*.test.mjs",
     "check:catalog": "node scripts/check-theme-catalog.mjs",
     "check:manifests": "npm run build:types && node scripts/check-theme-manifests.mjs",
-    "quality": "npm run typecheck && npm test && npm run check:catalog && npm run check:manifests"
+    "quality": "npm run typecheck && npm test && npm run check:catalog && npm run check:manifests && npm run check:assets",
+    "check:assets": "node scripts/check-theme-assets.mjs"
   },
   "dependencies": {
     "react": "19.3.1",
