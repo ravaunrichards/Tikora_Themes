@@ -16,7 +16,7 @@ A dedicated, platform-aware theme library for TIKORA. This repository is the sou
 
 ## Repository boundaries
 
-This repository owns theme data, theme-related visual assets, theme schema and tooling, preview/customization experiences, and integration adapters. It does not own TIKORA authentication, user accounts, payments, messaging, live services, or the application's global navigation. Those are integrated through approved TIKORA contracts.
+This repository owns global application theme data, semantic tokens, theme-specific 3D visual assets, schema and tooling, preview/customization experiences, and integration adapters. Wallpapers, system sounds, notification sounds, and ringtones belong to their separate TIKORA repositories; this repository may reference them but must not duplicate their catalogs or media. It does not own TIKORA authentication, user accounts, payments, messaging, live services, or the application's global navigation. Those are integrated through approved TIKORA contracts.
 
 ## Planned capabilities
 
