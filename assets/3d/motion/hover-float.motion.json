@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tikora-motion-hover-float-v1",
+  "name": "Hover Float",
+  "type": "3d-motion-preset",
+  "animation": {
+    "durationMs": 4600,
+    "loop": true,
+    "easing": "ease-in-out",
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "degrees": 0,
+    "distanceMeters": 0.035,
+    "maxOffsetPx": 0
+  },
+  "accessibility": {
+    "reducedMotionFallback": "static",
+    "disableWhenReducedMotion": true
+  },
+  "performance": {
+    "maxFps": 30
+  }
+}
