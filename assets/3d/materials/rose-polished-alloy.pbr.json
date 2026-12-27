@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tikora-rose-polished-alloy",
+  "name": "TIKORA Rose Polished Alloy",
+  "shader": "glTF-2.0-metallic-roughness",
+  "material": {
+    "baseColorFactor": [
+      255,
+      62,
+      133,
+      255
+    ],
+    "metallicFactor": 0.72,
+    "roughnessFactor": 0.18,
+    "alphaMode": "OPAQUE",
+    "doubleSided": true
+  },
+  "textures": [],
+  "tags": [
+    "rose",
+    "alloy",
+    "accent"
+  ],
+  "notes": "Original TIKORA PBR preset. Values are starting points; validate appearance under the target environment lighting before release."
+}
