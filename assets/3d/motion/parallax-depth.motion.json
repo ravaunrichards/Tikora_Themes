@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tikora-motion-parallax-depth-v1",
+  "name": "Parallax Depth",
+  "type": "3d-motion-preset",
+  "animation": {
+    "durationMs": 800,
+    "loop": false,
+    "easing": "ease-out",
+    "axis": null,
+    "degrees": 0,
+    "distanceMeters": 0,
+    "maxOffsetPx": 10
+  },
+  "accessibility": {
+    "reducedMotionFallback": "disabled",
+    "disableWhenReducedMotion": true
+  },
+  "performance": {
+    "maxFps": 30
+  }
+}
