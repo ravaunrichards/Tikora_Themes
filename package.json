@@ -1,0 +1,31 @@
+{
+  "name": "tikora-themes",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run build:types && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "build:types": "tsc -p tsconfig.json",
+    "test": "npm run build:types && node --test tests/*.test.mjs",
+    "check:catalog": "node scripts/check-theme-catalog.mjs",
+    "check:manifests": "npm run build:types && node scripts/check-theme-manifests.mjs",
+    "quality": "npm run typecheck && npm test && npm run check:catalog && npm run check:manifests"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.5"
+  }
+}
