@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tikora-cyan-polished-alloy",
+  "name": "TIKORA Cyan Polished Alloy",
+  "shader": "glTF-2.0-metallic-roughness",
+  "material": {
+    "baseColorFactor": [
+      74,
+      213,
+      223,
+      255
+    ],
+    "metallicFactor": 0.72,
+    "roughnessFactor": 0.17,
+    "alphaMode": "OPAQUE",
+    "doubleSided": true
+  },
+  "textures": [],
+  "tags": [
+    "cyan",
+    "alloy",
+    "accent"
+  ],
+  "notes": "Original TIKORA PBR preset. Values are starting points; validate appearance under the target environment lighting before release."
+}
