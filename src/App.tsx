@@ -128,7 +128,7 @@ function App() {
       if (file.size > 1024 * 1024) throw new Error('Theme file must be 1 MB or smaller.')
       const manifest = JSON.parse(await file.text()) as ThemeManifest
       assertThemeManifest(manifest)
-      setImportedTheme(manifest)
+      saveUserTheme(manifest)
       setSelectedId(manifest.id)
       setActiveCollection('All collections')
       setQuery('')
