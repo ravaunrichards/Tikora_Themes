@@ -15,7 +15,9 @@
     "modificationAllowed": true
   },
   "files": {
-    "source": [],
+    "source": [
+      "assets/3d/scenes/catalog.json"
+    ],
     "runtime": [
       "assets/3d/scenes/obsidian-studio.scene.json",
       "assets/3d/scenes/glass-atrium.scene.json",
