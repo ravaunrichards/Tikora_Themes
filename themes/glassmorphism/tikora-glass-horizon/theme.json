@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tikora-glass-horizon",
+  "name": "TIKORA Glass Horizon",
+  "version": "0.1.0",
+  "category": "glassmorphism",
+  "description": "Draft Glass Horizon theme concept for TIKORA. Requires visual, contrast, and device review before publication.",
+  "baseMode": "dark",
+  "compatibility": {
+    "themeEngine": ">=1.0.0",
+    "platforms": [
+      "web",
+      "android"
+    ]
+  },
+  "tokens": {
+    "color": {
+      "brand": {
+        "rose": "#67DDE8",
+        "violet": "#9C75FF",
+        "cyan": "#9C75FF",
+        "gold": "#67DDE8"
+      },
+      "text": {
+        "primary": "#D8F4FF",
+        "secondary": "#9C75FF",
+        "muted": "#9C75FF"
+      },
+      "surface": {
+        "canvas": "#101C32",
+        "raised": "#172A45",
+        "elevated": "#172A45",
+        "overlay": "#172A45"
+      },
+      "border": {
+        "subtle": "#9C75FF"
+      },
+      "focus": {
+        "ring": "#9C75FF"
+      }
+    },
+    "spacing": {
+      "1": 4,
+      "2": 8,
+      "3": 12,
+      "4": 16,
+      "5": 20,
+      "6": 24,
+      "8": 32,
+      "10": 40
+    },
+    "radius": {
+      "sm": 8,
+      "md": 12,
+      "lg": 18,
+      "xl": 24
+    },
+    "typography": {
+      "body": "Inter, ui-sans-serif, system-ui, sans-serif",
+      "display": "Inter, ui-sans-serif, system-ui, sans-serif"
+    },
+    "motion": {
+      "fast": 140,
+      "standard": 200,
+      "easeStandard": "cubic-bezier(.2,.75,.25,1)"
+    },
+    "elevation": {
+      "card": "0 12px 34px rgba(0,0,0,.18)"
+    }
+  },
+  "assets": [
+    "tikora-theme-icon-glassmorphism-v1",
+    "tikora-pbr-material-library-v1",
+    "tikora-procedural-texture-library-v1",
+    "tikora-presentation-scene-library-v1",
+    "tikora-3d-motion-library-v1",
+    "tikora-prism-emblem-v1"
+  ],
+  "metadata": {
+    "status": "draft",
+    "sourceRepository": "ravaunrichards/Tikora_Themes",
+    "tags": [
+      "glass",
+      "translucent",
+      "cool"
+    ]
+  }
+}
