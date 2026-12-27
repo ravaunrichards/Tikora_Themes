@@ -1,0 +1,50 @@
+{
+  "id": "tikora-procedural-texture-library-v1",
+  "name": "TIKORA Procedural Texture Library",
+  "assetType": "vector-surface-texture-library",
+  "status": "concept",
+  "source": {
+    "creatorOrProvider": "Original procedural SVG texture set authored for TIKORA",
+    "sourceReference": "assets/3d/textures/catalog.json",
+    "generated": true
+  },
+  "rights": {
+    "status": "internal-project-asset",
+    "licenseOrPermission": "Original procedural SVG artwork authored for this TIKORA repository.",
+    "commercialUse": "Review repository distribution policy before release.",
+    "modificationAllowed": true
+  },
+  "files": {
+    "source": [
+      "assets/3d/textures/catalog.json"
+    ],
+    "runtime": [
+      "assets/3d/textures/brushed-titanium.svg",
+      "assets/3d/textures/carbon-weave.svg",
+      "assets/3d/textures/frosted-glass.svg",
+      "assets/3d/textures/iridescent-prism.svg",
+      "assets/3d/textures/satin-gold.svg"
+    ],
+    "previews": []
+  },
+  "technical": {
+    "format": "SVG",
+    "textureCount": 5,
+    "tileable": true,
+    "usage": "Presentation overlays; these are not yet packed PBR GPU texture maps."
+  },
+  "usage": {
+    "themeIds": [
+      "tikora-titanium-prism",
+      "tikora-obsidian-atelier",
+      "tikora-glass-horizon",
+      "tikora-circuit-neon",
+      "tikora-arcade-night",
+      "tikora-creator-studio"
+    ],
+    "intendedPlatforms": [
+      "web",
+      "android"
+    ]
+  }
+}
