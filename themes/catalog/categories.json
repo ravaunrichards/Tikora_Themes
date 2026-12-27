@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "1.0",
+  "status": "planned-taxonomy",
+  "categories": [
+    {
+      "id": "dark",
+      "name": "Dark",
+      "description": "Low-luminance themes with semantic contrast."
+    },
+    {
+      "id": "light",
+      "name": "Light",
+      "description": "Bright themes with carefully controlled surfaces."
+    },
+    {
+      "id": "amoled",
+      "name": "AMOLED",
+      "description": "Deep-black surfaces designed for OLED display characteristics."
+    },
+    {
+      "id": "glassmorphism",
+      "name": "Glassmorphism",
+      "description": "Translucent layered surfaces with restrained blur and readable text."
+    },
+    {
+      "id": "3d-realistic",
+      "name": "3D Realistic",
+      "description": "Tactile themes using premium material treatments."
+    },
+    {
+      "id": "luxury",
+      "name": "Luxury",
+      "description": "Refined metallic, ceramic, satin, and editorial treatments."
+    },
+    {
+      "id": "minimalist",
+      "name": "Minimalist",
+      "description": "Focused layouts with low visual noise."
+    },
+    {
+      "id": "gradient",
+      "name": "Gradient",
+      "description": "Color-rich palettes using accessible gradient systems."
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "description": "Organic palettes and nature-inspired visual references."
+    },
+    {
+      "id": "futuristic",
+      "name": "Futuristic",
+      "description": "Technology-inspired themes with disciplined effects."
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming",
+      "description": "High-energy visual treatments for gaming and entertainment."
+    },
+    {
+      "id": "creator",
+      "name": "Creator",
+      "description": "Creator-focused visual systems for publishing and studio workflows."
+    },
+    {
+      "id": "seasonal",
+      "name": "Seasonal",
+      "description": "Time-limited seasonal and celebratory collections."
+    },
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "description": "Purpose-built accessible presets and combinations."
+    },
+    {
+      "id": "high-contrast",
+      "name": "High Contrast",
+      "description": "Strong foreground and background separation."
+    }
+  ]
+}
