@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tikora-chrome-polished",
+  "name": "Polished Titanium Chrome",
+  "shader": "glTF-2.0-metallic-roughness",
+  "material": {
+    "baseColorFactor": [
+      178,
+      190,
+      214,
+      255
+    ],
+    "metallicFactor": 0.96,
+    "roughnessFactor": 0.16,
+    "alphaMode": "OPAQUE",
+    "doubleSided": true
+  },
+  "textures": [],
+  "tags": [
+    "chrome",
+    "metallic",
+    "polished"
+  ],
+  "notes": "Original TIKORA PBR preset. Values are starting points; validate appearance under the target environment lighting before release."
+}
