@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "1.0",
+  "repository": "Tikora_Themes",
+  "productName": "TIKORA Themes",
+  "generatedAt": "2026-12-26",
+  "collections": [
+    {
+      "id": "theme-packs",
+      "path": "themes/catalog/themes.json",
+      "count": 15,
+      "unit": "theme manifests",
+      "status": "3 reference; 12 draft"
+    },
+    {
+      "id": "theme-category-icons",
+      "path": "assets/3d/icons/catalog.json",
+      "count": 15,
+      "unit": "SVG icon assets",
+      "status": "concept"
+    },
+    {
+      "id": "pbr-materials",
+      "path": "assets/3d/materials/catalog.json",
+      "count": 7,
+      "unit": "PBR parameter presets",
+      "status": "concept"
+    },
+    {
+      "id": "surface-textures",
+      "path": "assets/3d/textures/catalog.json",
+      "count": 5,
+      "unit": "tileable SVG presentation overlays",
+      "status": "concept"
+    },
+    {
+      "id": "presentation-scenes",
+      "path": "assets/3d/scenes/catalog.json",
+      "count": 4,
+      "unit": "scene profiles",
+      "status": "concept"
+    },
+    {
+      "id": "motion-presets",
+      "path": "assets/3d/motion/catalog.json",
+      "count": 4,
+      "unit": "motion profiles",
+      "status": "concept"
+    },
+    {
+      "id": "pbr-models",
+      "path": "assets/3d/models/tikora-prism-emblem-v1.gltf",
+      "count": 1,
+      "unit": "PBR glTF model",
+      "status": "concept"
+    }
+  ],
+  "standards": {
+    "naming": "kebab-case paths; stable asset IDs; semantic version suffixes for exported assets",
+    "provenance": "Every reusable asset needs a registry record, source/provenance, usage guidance, and rights review.",
+    "quality": "Validate manifests, asset references, PBR values, glTF buffer ranges, and reduced-motion behavior in CI.",
+    "release": "Concept and draft assets are not release-ready until visual, accessibility, device, and integration reviews pass."
+  }
+}
