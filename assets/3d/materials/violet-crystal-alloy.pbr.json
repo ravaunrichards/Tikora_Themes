@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tikora-violet-crystal-alloy",
+  "name": "TIKORA Violet Crystal Alloy",
+  "shader": "glTF-2.0-metallic-roughness",
+  "material": {
+    "baseColorFactor": [
+      148,
+      98,
+      255,
+      255
+    ],
+    "metallicFactor": 0.68,
+    "roughnessFactor": 0.14,
+    "alphaMode": "OPAQUE",
+    "doubleSided": true
+  },
+  "textures": [],
+  "tags": [
+    "violet",
+    "crystal",
+    "accent"
+  ],
+  "notes": "Original TIKORA PBR preset. Values are starting points; validate appearance under the target environment lighting before release."
+}
