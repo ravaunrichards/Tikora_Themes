@@ -10,7 +10,7 @@
 <ellipse cx="64" cy="111" rx="37" ry="6" fill="#000" opacity=".36"/>
 <rect x="13" y="10" width="102" height="104" rx="28" fill="#0B1020" stroke="url(#base_minimalist)" stroke-width="2.5"/>
 <path d="M25 31Q64 12 103 31" fill="none" stroke="#fff" stroke-opacity=".24" stroke-width="2"/>
-<g filter="url(#shadow_minimalist)"><path d="M64 31 91 46v32L64 94 37 78V46z" fill="url(#shape)" stroke="url(#edge)" stroke-width="2.8"/><path d="M64 31v32l27-17M64 63 37 46M64 63v31" fill="none" stroke="#fff" stroke-opacity=".86" stroke-width="2.5"/><path d="M47 48h13" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>
+<g filter="url(#shadow_minimalist)"><path d="M64 31 91 46v32L64 94 37 78V46z" fill="url(#shape_minimalist)" stroke="url(#edge_minimalist)" stroke-width="2.8"/><path d="M64 31v32l27-17M64 63 37 46M64 63v31" fill="none" stroke="#fff" stroke-opacity=".86" stroke-width="2.5"/><path d="M47 48h13" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>
 <ellipse cx="44" cy="29" rx="22" ry="11" fill="url(#shine_minimalist)" opacity=".65"/>
 <path d="M27 96Q64 108 101 96" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="2"/>
 </svg>
