@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tikora-champagne-gold",
+  "name": "Champagne Gold Alloy",
+  "shader": "glTF-2.0-metallic-roughness",
+  "material": {
+    "baseColorFactor": [
+      246,
+      200,
+      106,
+      255
+    ],
+    "metallicFactor": 0.82,
+    "roughnessFactor": 0.18,
+    "alphaMode": "OPAQUE",
+    "doubleSided": true
+  },
+  "textures": [],
+  "tags": [
+    "gold",
+    "champagne",
+    "luxury"
+  ],
+  "notes": "Original TIKORA PBR preset. Values are starting points; validate appearance under the target environment lighting before release."
+}
