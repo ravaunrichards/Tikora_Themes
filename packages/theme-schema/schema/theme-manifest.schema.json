@@ -1,0 +1,396 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tikora.app/schemas/theme-manifest-1.0.json",
+  "title": "Tikora Theme Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "name",
+    "version",
+    "category",
+    "description",
+    "baseMode",
+    "compatibility",
+    "tokens",
+    "assets",
+    "metadata"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "minLength": 3,
+      "maxLength": 64
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 80
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(-[0-9A-Za-z.-]+)?$"
+    },
+    "category": {
+      "enum": [
+        "dark",
+        "light",
+        "amoled",
+        "glassmorphism",
+        "3d-realistic",
+        "luxury",
+        "minimalist",
+        "gradient",
+        "nature",
+        "futuristic",
+        "gaming",
+        "creator",
+        "seasonal",
+        "accessibility",
+        "high-contrast"
+      ]
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 320
+    },
+    "baseMode": {
+      "enum": [
+        "dark",
+        "light",
+        "amoled"
+      ]
+    },
+    "compatibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "themeEngine",
+        "platforms"
+      ],
+      "properties": {
+        "themeEngine": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 64
+        },
+        "platforms": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "web",
+              "android"
+            ]
+          }
+        }
+      }
+    },
+    "tokens": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "color",
+        "spacing",
+        "radius",
+        "typography",
+        "motion",
+        "elevation"
+      ],
+      "properties": {
+        "color": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "brand",
+            "text",
+            "surface",
+            "border",
+            "focus"
+          ],
+          "properties": {
+            "brand": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "rose",
+                "violet",
+                "cyan",
+                "gold"
+              ],
+              "properties": {
+                "rose": {
+                  "$ref": "#/$defs/color"
+                },
+                "violet": {
+                  "$ref": "#/$defs/color"
+                },
+                "cyan": {
+                  "$ref": "#/$defs/color"
+                },
+                "gold": {
+                  "$ref": "#/$defs/color"
+                }
+              }
+            },
+            "text": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "primary",
+                "secondary",
+                "muted"
+              ],
+              "properties": {
+                "primary": {
+                  "$ref": "#/$defs/color"
+                },
+                "secondary": {
+                  "$ref": "#/$defs/color"
+                },
+                "muted": {
+                  "$ref": "#/$defs/color"
+                }
+              }
+            },
+            "surface": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "canvas",
+                "raised",
+                "elevated",
+                "overlay"
+              ],
+              "properties": {
+                "canvas": {
+                  "$ref": "#/$defs/color"
+                },
+                "raised": {
+                  "$ref": "#/$defs/color"
+                },
+                "elevated": {
+                  "$ref": "#/$defs/color"
+                },
+                "overlay": {
+                  "$ref": "#/$defs/color"
+                }
+              }
+            },
+            "border": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "subtle"
+              ],
+              "properties": {
+                "subtle": {
+                  "$ref": "#/$defs/color"
+                }
+              }
+            },
+            "focus": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "ring"
+              ],
+              "properties": {
+                "ring": {
+                  "$ref": "#/$defs/color"
+                }
+              }
+            }
+          }
+        },
+        "spacing": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "8",
+            "10"
+          ],
+          "properties": {
+            "1": {
+              "$ref": "#/$defs/number"
+            },
+            "2": {
+              "$ref": "#/$defs/number"
+            },
+            "3": {
+              "$ref": "#/$defs/number"
+            },
+            "4": {
+              "$ref": "#/$defs/number"
+            },
+            "5": {
+              "$ref": "#/$defs/number"
+            },
+            "6": {
+              "$ref": "#/$defs/number"
+            },
+            "8": {
+              "$ref": "#/$defs/number"
+            },
+            "10": {
+              "$ref": "#/$defs/number"
+            }
+          }
+        },
+        "radius": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sm",
+            "md",
+            "lg",
+            "xl"
+          ],
+          "properties": {
+            "sm": {
+              "$ref": "#/$defs/number"
+            },
+            "md": {
+              "$ref": "#/$defs/number"
+            },
+            "lg": {
+              "$ref": "#/$defs/number"
+            },
+            "xl": {
+              "$ref": "#/$defs/number"
+            }
+          }
+        },
+        "typography": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "body",
+            "display"
+          ],
+          "properties": {
+            "body": {
+              "$ref": "#/$defs/font"
+            },
+            "display": {
+              "$ref": "#/$defs/font"
+            }
+          }
+        },
+        "motion": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "fast",
+            "standard",
+            "easeStandard"
+          ],
+          "properties": {
+            "fast": {
+              "$ref": "#/$defs/number"
+            },
+            "standard": {
+              "$ref": "#/$defs/number"
+            },
+            "easeStandard": {
+              "type": "string",
+              "minLength": 3,
+              "maxLength": 100
+            }
+          }
+        },
+        "elevation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "card"
+          ],
+          "properties": {
+            "card": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 180
+            }
+          }
+        }
+      }
+    },
+    "assets": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+        "maxLength": 96
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "tags"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "reference",
+            "draft",
+            "review",
+            "published",
+            "deprecated",
+            "withdrawn"
+          ]
+        },
+        "tags": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 32
+          }
+        },
+        "sourceRepository": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "sourceFile": {
+          "type": "string",
+          "maxLength": 160
+        }
+      }
+    }
+  },
+  "$defs": {
+    "color": {
+      "type": "string",
+      "maxLength": 160,
+      "pattern": "^(#[0-9a-fA-F]{3,4}([0-9a-fA-F]{2}){0,2}|rgba?\\([0-9.,%\\s+-]+\\)|hsla?\\([0-9.,%\\s+-]+\\))$"
+    },
+    "number": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 256
+    },
+    "font": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 200,
+      "pattern": "^(?!.*(?:url\\(|expression\\(|javascript:|[{};])).+$"
+    }
+  }
+}
