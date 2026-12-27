@@ -1,5 +1,5 @@
-import { assertThemeManifest, type ThemeManifest, type ThemePlatform } from '../../theme-schema/src'
-import { toThemeCssVariables, type ThemeCssVariables } from '../../theme-tokens/src'
+import { assertThemeManifest, type ThemeManifest, type ThemePlatform } from '../../theme-schema/src/index.js'
+import { toThemeCssVariables, type ThemeCssVariables } from '../../theme-tokens/src/index.js'
 
 export interface ThemeRuntimePreferences {
   reduceMotion?: boolean
