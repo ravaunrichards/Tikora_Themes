@@ -68,7 +68,9 @@
       "card": "none"
     }
   },
-  "assets": [],
+  "assets": [
+    "tikora-prism-emblem-v1"
+  ],
   "metadata": {
     "status": "reference",
     "sourceRepository": "ravaunrichards/Tikora",
