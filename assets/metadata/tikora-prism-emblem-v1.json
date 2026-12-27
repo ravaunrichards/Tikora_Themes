@@ -22,7 +22,9 @@
     "runtime": [
       "assets/3d/models/tikora-prism-emblem-v1.gltf"
     ],
-    "previews": []
+    "previews": [
+      "assets/3d/previews/tikora-prism-emblem-v1.svg"
+    ]
   },
   "technical": {
     "dimensionsOrScale": "Scene scale in meters; single mesh with 152 vertices and embedded glTF buffer.",
