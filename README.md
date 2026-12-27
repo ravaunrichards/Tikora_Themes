@@ -84,7 +84,7 @@ The repository has a working React, TypeScript, and Vite Theme Studio, a schema-
 
 - **3 reference themes:** TIKORA Dark, TIKORA Light, and TIKORA AMOLED, based on inspected host design-system values.
 - **12 draft concepts:** Glass Horizon, Titanium Prism, Obsidian Atelier, Quiet Canvas, Aurora Spectrum, Verdant Grove, Circuit Neon, Arcade Night, Creator Studio, Winter Frost, Accessible Balanced, and Contrast Pro.
-- **Initial 3D model:** TIKORA Prism Emblem in glTF 2.0 with embedded PBR material data and a reproducible generator script.
+- **3D starter library:** one reusable glTF 2.0 PBR prism model, fifteen theme-family vector icons, seven shared PBR material presets, and five tileable SVG surface overlays, each with registry metadata.
 - **Automation:** GitHub Actions quality workflow for Node.js 24 and 26, with type, test, catalog, manifest, and asset validation commands.
 
 Draft themes are review material, not released themes. The initial 3D emblem is a concept asset; the wider 3D collection, preview renders, higher-detail variants, and device-performance reviews remain in progress. The repository is not yet integrated into the live TIKORA navigation/settings flow. The host's global preference persistence contract must be verified before connecting saved theme preferences.
