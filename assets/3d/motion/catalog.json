@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "presetCount": 4,
+  "entries": [
+    {
+      "id": "tikora-motion-slow-orbit-v1",
+      "path": "assets/3d/motion/slow-orbit.motion.json"
+    },
+    {
+      "id": "tikora-motion-hover-float-v1",
+      "path": "assets/3d/motion/hover-float.motion.json"
+    },
+    {
+      "id": "tikora-motion-highlight-sweep-v1",
+      "path": "assets/3d/motion/highlight-sweep.motion.json"
+    },
+    {
+      "id": "tikora-motion-parallax-depth-v1",
+      "path": "assets/3d/motion/parallax-depth.motion.json"
+    }
+  ]
+}
