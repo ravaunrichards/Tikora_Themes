@@ -1,0 +1,34 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Builds and dependencies
+node_modules/
+dist/
+build/
+coverage/
+.next/
+.expo/
+.turbo/
+*.tsbuildinfo
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# 3D caches and temporary files
+*.blend1
+*.blend2
+*.autosave
+*.tmp
+.cache/
+render-cache/
+tmp/
