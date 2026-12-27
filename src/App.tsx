@@ -95,7 +95,7 @@ function App() {
           <a className="nav-link nav-link--muted" href="#assets"><span>✧</span> 3D asset library</a>
         </nav>
         <div className="sidebar__bottom">
-          <div className="sidebar__status"><span /> Foundation build</div>
+          <div className="sidebar__status"><span /> 15-theme starter</div>
           <small>Repository 01 / 05</small>
         </div>
       </aside>
@@ -104,7 +104,7 @@ function App() {
         <header className="topbar">
           <div className="breadcrumb">TIKORA <span>/</span> DESIGN SYSTEM <span>/</span> THEMES</div>
           <div className="topbar__right">
-            <span className="build-tag">REFERENCE PREVIEW</span>
+            <span className="build-tag">CONCEPT PREVIEW</span>
             <span className="avatar">T</span>
           </div>
         </header>
@@ -204,7 +204,7 @@ function App() {
             <div><strong>Premium 3D library — production phase</strong><p>Material systems, realistic 3D icons, model sources, optimized exports, and theme preview scenes are being tracked separately from wallpaper and sound repositories.</p></div>
             <span className="asset-note__status">PLANNED</span>
           </section>
-          <footer className="footer"><span>TIKORA THEMES</span><span>REPOSITORY 01 · FOUNDATION PREVIEW</span></footer>
+          <footer className="footer"><span>TIKORA THEMES</span><span>REPOSITORY 01 · 15-PACK STARTER PREVIEW</span></footer>
         </div>
       </main>
     </div>
