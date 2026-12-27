@@ -4,7 +4,7 @@ import type { ThemeManifest } from '../packages/theme-schema/src/types.js'
 import { themeLibrary } from './theme-library'
 
 const collections = [
-  'Dark', 'Light', 'AMOLED', 'Glass', '3D Realistic', 'Luxury',
+  'Dark', 'Light', 'AMOLED', 'Glassmorphism', '3D Realistic', 'Luxury',
   'Minimal', 'Gradient', 'Nature', 'Futuristic', 'Gaming',
   'Creator', 'Seasonal', 'Accessibility', 'High Contrast',
 ]
