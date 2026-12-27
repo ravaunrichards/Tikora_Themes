@@ -22,21 +22,21 @@
         "gold": "#176B87"
       },
       "text": {
-        "primary": "#FFFFFF",
-        "secondary": "#245B92",
-        "muted": "#245B92"
+        "primary": "#17212B",
+        "secondary": "#334155",
+        "muted": "#526274"
       },
       "surface": {
-        "canvas": "#101820",
-        "raised": "#1C2B36",
-        "elevated": "#1C2B36",
-        "overlay": "#1C2B36"
+        "canvas": "#F5F8FA",
+        "raised": "#FFFFFF",
+        "elevated": "#FFFFFF",
+        "overlay": "#FFFFFF"
       },
       "border": {
-        "subtle": "#245B92"
+        "subtle": "#64748B"
       },
       "focus": {
-        "ring": "#245B92"
+        "ring": "#075985"
       }
     },
     "spacing": {
