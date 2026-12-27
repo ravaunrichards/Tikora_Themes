@@ -159,5 +159,44 @@ if (textureCatalog.entries.length !== 5) {
   throw new Error(`Expected five starter surface textures, found ${textureCatalog.entries.length}.`)
 }
 
-console.log(`Theme assets valid: ${assetRecords.size} registered; ${referencedAssets.size} referenced; ${manifests.length} theme manifests; ${materialCatalog.materials.length} PBR materials; ${textureCatalog.entries.length} surface textures.`)
+
+const iconCatalogPath = join(root, 'assets/3d/icons/catalog.json')
+const iconCatalog = JSON.parse(await readFile(iconCatalogPath, 'utf8'))
+if (iconCatalog.schemaVersion !== '1.0' || iconCatalog.iconCount !== 15 || iconCatalog.entries.length !== 15) {
+  throw new Error('TIKORA theme icon catalog must contain fifteen icons.')
+}
+const iconCategories = new Set()
+for (const icon of iconCatalog.entries) {
+  if (iconCategories.has(icon.category)) throw new Error(`Duplicate theme category icon: ${icon.category}`)
+  iconCategories.add(icon.category)
+  await access(join(root, icon.path))
+  if (!assetRecords.has(icon.id)) throw new Error(`Theme icon is missing registry metadata: ${icon.id}`)
+}
+
+const sceneCatalog = JSON.parse(await readFile(join(root, 'assets/3d/scenes/catalog.json'), 'utf8'))
+if (sceneCatalog.schemaVersion !== '1.0' || sceneCatalog.sceneCount !== 4 || sceneCatalog.entries.length !== 4) {
+  throw new Error('TIKORA presentation scene catalog must contain four scene profiles.')
+}
+for (const scene of sceneCatalog.entries) {
+  const profile = JSON.parse(await readFile(join(root, scene.path), 'utf8'))
+  if (profile.id !== scene.id || profile.type !== '3d-presentation-scene'
+    || !profile.camera || !Array.isArray(profile.lights) || profile.lights.length < 2) {
+    throw new Error(`Invalid 3D presentation scene: ${scene.id}`)
+  }
+}
+
+const motionCatalog = JSON.parse(await readFile(join(root, 'assets/3d/motion/catalog.json'), 'utf8'))
+if (motionCatalog.schemaVersion !== '1.0' || motionCatalog.presetCount !== 4 || motionCatalog.entries.length !== 4) {
+  throw new Error('TIKORA 3D motion catalog must contain four presets.')
+}
+for (const motion of motionCatalog.entries) {
+  const profile = JSON.parse(await readFile(join(root, motion.path), 'utf8'))
+  if (profile.id !== motion.id || profile.type !== '3d-motion-preset'
+    || !profile.accessibility?.disableWhenReducedMotion
+    || !['static', 'disabled'].includes(profile.accessibility?.reducedMotionFallback)) {
+    throw new Error(`Invalid or inaccessible 3D motion preset: ${motion.id}`)
+  }
+}
+
+console.log(`Theme assets valid: ${assetRecords.size} registered; ${referencedAssets.size} referenced; ${manifests.length} theme manifests; ${materialCatalog.materials.length} PBR materials; ${textureCatalog.entries.length} surface textures; ${iconCatalog.entries.length} category icons; ${sceneCatalog.entries.length} scenes; ${motionCatalog.entries.length} motion presets.`)
 console.log(`Validated glTF 2.0 PBR model: ${relative(root, modelPath)} (${positions.count} vertices, ${indices.count / 3} triangles, ${binary.length.toLocaleString()} embedded bytes).`)
