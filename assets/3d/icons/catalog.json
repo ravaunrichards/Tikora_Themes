@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "1.0",
+  "iconCount": 15,
+  "entries": [
+    {
+      "id": "tikora-theme-icon-dark-v1",
+      "category": "dark",
+      "theme": "tikora-dark",
+      "path": "assets/3d/icons/theme-icon-dark-v1.svg"
+    },
+    {
+      "id": "tikora-theme-icon-light-v1",
+      "category": "light",
+      "theme": "tikora-light",
+      "path": "assets/3d/icons/theme-icon-light-v1.svg"
+    },
+    {
+      "id": "tikora-theme-icon-amoled-v1",
+      "category": "amoled",
+      "theme": "tikora-amoled",
+      "path": "assets/3d/icons/theme-icon-amoled-v1.svg"
+    },
+    {
+      "id": "tikora-theme-icon-glassmorphism-v1",
+      "category": "glassmorphism",
+      "theme": "tikora-glass-horizon",
+      "path": "assets/3d/icons/theme-icon-glassmorphism-v1.svg"
+    },
+    {
+      "id": "tikora-theme-icon-3d-realistic-v1",
+      "category": "3d-realistic",
+      "theme": "tikora-titanium-prism",
+      "path": "assets/3d/icons/theme-icon-3d-realistic-v1.svg"
+    },
+    {
+      "id": "tikora-theme-icon-luxury-v1",
+      "category": "luxury",
+      "theme": "tikora-obsidian-atelier",
+      "path": "assets/3d/icons/theme-icon-luxury-v1.svg"
+    },
+    {
+      "id": "tikora-theme-icon-minimalist-v1",
+      "category": "minimalist",
+      "theme": "tikora-quiet-canvas",
+      "path": "assets/3d/icons/theme-icon-minimalist-v1.svg"
+    },
+    {
+      "id": "tikora-theme-icon-gradient-v1",
+      "category": "gradient",
+      "theme": "tikora-aurora-spectrum",
+      "path": "assets/3d/icons/theme-icon-gradient-v1.svg"
+    },
+    {
+      "id": "tikora-theme-icon-nature-v1",
+      "category": "nature",
+      "theme": "tikora-verdant-grove",
+      "path": "assets/3d/icons/theme-icon-nature-v1.svg"
+    },
+    {
+      "id": "tikora-theme-icon-futuristic-v1",
+      "category": "futuristic",
+      "theme": "tikora-circuit-neon",
+      "path": "assets/3d/icons/theme-icon-futuristic-v1.svg"
+    },
+    {
+      "id": "tikora-theme-icon-gaming-v1",
+      "category": "gaming",
+      "theme": "tikora-arcade-night",
+      "path": "assets/3d/icons/theme-icon-gaming-v1.svg"
+    },
+    {
+      "id": "tikora-theme-icon-creator-v1",
+      "category": "creator",
+      "theme": "tikora-creator-studio",
+      "path": "assets/3d/icons/theme-icon-creator-v1.svg"
+    },
+    {
+      "id": "tikora-theme-icon-seasonal-v1",
+      "category": "seasonal",
+      "theme": "tikora-winter-frost",
+      "path": "assets/3d/icons/theme-icon-seasonal-v1.svg"
+    },
+    {
+      "id": "tikora-theme-icon-accessibility-v1",
+      "category": "accessibility",
+      "theme": "tikora-accessible-balanced",
+      "path": "assets/3d/icons/theme-icon-accessibility-v1.svg"
+    },
+    {
+      "id": "tikora-theme-icon-high-contrast-v1",
+      "category": "high-contrast",
+      "theme": "tikora-contrast-pro",
+      "path": "assets/3d/icons/theme-icon-high-contrast-v1.svg"
+    }
+  ]
+}
