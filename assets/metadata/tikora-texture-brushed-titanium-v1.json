@@ -1,0 +1,52 @@
+{
+  "id": "tikora-texture-brushed-titanium-v1",
+  "name": "TIKORA Brushed Titanium Surface",
+  "assetType": "vector-surface-texture",
+  "status": "concept",
+  "source": {
+    "creatorOrProvider": "Original procedural SVG texture authored for TIKORA",
+    "sourceReference": "assets/3d/textures/brushed-titanium.svg",
+    "generated": true
+  },
+  "rights": {
+    "status": "internal-project-asset",
+    "licenseOrPermission": "Original procedural SVG artwork authored for this TIKORA repository.",
+    "commercialUse": "Review repository distribution policy before release.",
+    "modificationAllowed": true
+  },
+  "files": {
+    "source": [],
+    "runtime": [
+      "assets/3d/textures/brushed-titanium.svg"
+    ],
+    "previews": [
+      "assets/3d/textures/brushed-titanium.svg"
+    ]
+  },
+  "technical": {
+    "format": "SVG",
+    "tileable": true,
+    "dimensions": "512x512",
+    "colorSpace": "sRGB",
+    "usage": "Presentation overlay; convert to optimized PBR texture maps before use as a GPU material texture."
+  },
+  "usage": {
+    "themeIds": [
+      "tikora-titanium-prism",
+      "tikora-obsidian-atelier",
+      "tikora-glass-horizon",
+      "tikora-circuit-neon",
+      "tikora-arcade-night",
+      "tikora-creator-studio"
+    ],
+    "intendedPlatforms": [
+      "web",
+      "android"
+    ],
+    "tags": [
+      "metal",
+      "brushed",
+      "titanium"
+    ]
+  }
+}
