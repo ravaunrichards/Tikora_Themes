@@ -68,5 +68,6 @@ test('applies reduced-motion preferences to resolved theme values', async () => 
 
 test('rejects a theme on a platform it does not support', async () => {
   const source = JSON.parse(await readFile(new URL('../themes/dark/tikora-dark/theme.json', import.meta.url), 'utf8'))
+  source.compatibility.platforms = ['web']
   assert.throws(() => resolveTheme(source, { platform: 'android' }), /does not support/)
 })
