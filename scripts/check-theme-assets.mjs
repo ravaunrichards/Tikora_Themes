@@ -117,5 +117,30 @@ for (let i = 0; i < indices.count; i += 1) {
   }
 }
 
-console.log(`Theme assets valid: ${assetRecords.size} registered; ${referencedAssets.size} referenced; ${manifests.length} theme manifests.`)
+
+const materialCatalogPath = join(root, 'assets/3d/materials/catalog.json')
+const materialCatalog = JSON.parse(await readFile(materialCatalogPath, 'utf8'))
+if (materialCatalog.schemaVersion !== '1.0' || !Array.isArray(materialCatalog.materials)) {
+  throw new Error('TIKORA PBR material catalog has an unsupported or invalid schema.')
+}
+const materialIds = new Set()
+for (const entry of materialCatalog.materials) {
+  if (materialIds.has(entry.id)) throw new Error(`Duplicate PBR material ID: ${entry.id}`)
+  materialIds.add(entry.id)
+  const material = JSON.parse(await readFile(join(root, entry.path), 'utf8'))
+  const pbr = material.material
+  if (material.id !== entry.id || !pbr || !Array.isArray(pbr.baseColorFactor) || pbr.baseColorFactor.length !== 4) {
+    throw new Error(`Invalid PBR material record: ${entry.id}`)
+  }
+  if (pbr.baseColorFactor.some((channel) => !Number.isFinite(channel) || channel < 0 || channel > 255)
+    || !Number.isFinite(pbr.metallicFactor) || pbr.metallicFactor < 0 || pbr.metallicFactor > 1
+    || !Number.isFinite(pbr.roughnessFactor) || pbr.roughnessFactor < 0 || pbr.roughnessFactor > 1) {
+    throw new Error(`PBR material values are out of range: ${entry.id}`)
+  }
+}
+if (materialCatalog.materials.length !== 7) {
+  throw new Error(`Expected seven starter PBR materials, found ${materialCatalog.materials.length}.`)
+}
+
+console.log(`Theme assets valid: ${assetRecords.size} registered; ${referencedAssets.size} referenced; ${manifests.length} theme manifests; ${materialCatalog.materials.length} PBR materials.`)
 console.log(`Validated glTF 2.0 PBR model: ${relative(root, modelPath)} (${positions.count} vertices, ${indices.count / 3} triangles, ${binary.length.toLocaleString()} embedded bytes).`)
